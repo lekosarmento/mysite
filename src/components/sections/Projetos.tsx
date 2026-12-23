@@ -9,7 +9,7 @@ import { ProductLoop } from "@/components/ui/ProductLoop";
 interface Project {
   /** o que o produto resolve, em linguagem de negócio */
   title: string;
-  /** nome comercial (Donna, Konklave). Vira o kicker do card */
+  /** nome comercial (Captando, Konklave). Vira o kicker do card */
   product?: string;
   desc: string;
   tags: string[];
@@ -21,6 +21,8 @@ interface Project {
   /** loop do produto rodando, sem extensão. Vira o poster quando ausente */
   video?: string;
   link: string;
+  /** selo quando não há link público. Ausente = "em produção" */
+  status?: string;
 }
 
 /**
@@ -51,7 +53,7 @@ export function Projetos() {
           <div className="projcard" key={i}>
             {/* prova visual antes do texto: o produto rodando quando existe
                 gravação, o print quando não, e o placeholder pros que não têm
-                tela pública (Donna é repositório, o Radar ainda não subiu) */}
+                tela pública */}
             <ProductLoop
               video={p.video}
               image={p.image}
@@ -59,7 +61,7 @@ export function Projetos() {
               vazio={t("projects.imageSoon") as string}
             />
 
-            {!p.link && <div className="soon">{t("projects.inProduction")}</div>}
+            {!p.link && <div className="soon">{p.status ?? t("projects.inProduction")}</div>}
             <div className="pname">{p.product}</div>
             <div className="ch">{p.title}</div>
             <div className="cd">{p.desc}</div>

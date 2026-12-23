@@ -2,7 +2,7 @@
   "preloader": {
     "init": "Inicializando arquitectura",
     "ready": "Listo para explorar",
-    "tagline": "Estrategia que funciona."
+    "tagline": "Pensar antes de aplicar IA."
   },
   "menu": {
     "open": "Menú",
@@ -18,12 +18,12 @@
     "pontuais": "Puntuales",
     "processo": "Proceso",
     "construo": "Soluciones",
-    "diferenciais": "Diferenciales",
     "portfolio": "Portafolio",
     "formacao": "Formación",
     "stack": "Stack",
     "foot": "João Pessoa, BR · Atención global",
-    "resultados": "Resultados"
+    "resultados": "Resultados",
+    "palco": "Escenario"
   },
   "nav": {
     "sobre": "Sobre",
@@ -33,18 +33,20 @@
     "contato": "Contacto"
   },
   "hero": {
-    "headline": "José Werkley",
-    "kicker": "Marketing e IA, del posicionamiento al sistema en el aire",
-    "subtitle": "No vengo del laboratorio, vengo de la operación. Construyo agentes, automatizaciones y productos de IA que funcionan fuera de la demo.",
+    "headline": "Marketing, eventos\ne IA para hacer crecer\ntu empresa.",
+    "kicker": "Leko Sarmento · 15 años de marketing y eventos, ahora con IA",
+    "subtitle": "Llené teatros con algunos de los mayores humoristas de Brasil, llevé una marca de 0 a 50 mil seguidores sin anuncios y dirigí una campaña electoral de votación récord. Hoy uno esa experiencia con inteligencia artificial para que tu empresa atraiga más gente, atienda mejor y deje de perder tiempo en tareas repetidas.",
     "pill_empresa": "Soy empresa",
     "pill_recrutador": "Soy reclutador",
     "pill_contato": "Hable conmigo",
-    "scroll": "scroll to explore"
+    "scroll": "scroll to explore",
+    "cta_primary": "Conversar sobre mi proyecto",
+    "cta_secondary": "Ver lo que ya hice"
   },
   "statement": {
-    "line1": "Estrategia",
-    "line2": "que funciona.",
-    "caption": "La mayoría entrega la estrategia en diapositivas. Yo la entrego funcionando: agentes en vivo, automatizaciones activas, productos en producción."
+    "line1": "Pensar antes",
+    "line2": "de aplicar IA.",
+    "caption": "IA sobre un mal proceso solo hace que el error avance más rápido. Primero entiendo dónde tu empresa pierde clientes, tiempo y dinero. Después decido qué merece IA, y qué se resuelve sin ella."
   },
   "credentials": {
     "label": "Trayectoria con marcas como"
@@ -65,24 +67,20 @@
       },
       {
         "value": "MBA",
-        "label": "IA para Negocios"
+        "label": "AI Engineer y LLMOps"
       }
     ]
   },
   "products": {
-    "label": "Soluciones",
-    "heading": "Lo que construyo",
+    "label": "Lo que ganas",
+    "heading": "El resultado que entrego",
     "moreDetails": "+ cómo funciona",
     "lessDetails": "− recoger",
     "items": [
       {
-        "title": "Un agente que no duerme",
-        "desc": "Responde, hace triaje y agenda en el WhatsApp de tu cliente a cualquier hora. Cuando el caso pide una persona, te lo pasa.",
-        "flow": [
-          "El cliente escribe por WhatsApp",
-          "El agente hace triaje, responde y agenda",
-          "El caso difícil llega a ti"
-        ],
+        "title": "Cliente atendido al momento, incluso de madrugada",
+        "desc": "Quien escribe por WhatsApp recibe respuesta, resuelve dudas y sale con su cita. Tu equipo entra solo cuando el caso pide una persona.",
+        "proof": "Saúde Inteligente, recepción de consultorio que funciona 24 horas.",
         "tech": [
           "WhatsApp API",
           "LLM",
@@ -91,43 +89,24 @@
         "detail": "Agente conectado a la WhatsApp Cloud API, con memoria de la conversación, clasificación de intención y regla de escalado. Cuando el asunto se sale de lo que resuelve, la atención pasa a una persona con el historial adjunto."
       },
       {
-        "title": "El sistema que tu empresa no encuentra hecho",
-        "desc": "Cuando ninguna herramienta de estantería sirve, construyo la tuya, del primer prototipo al sistema funcionando con tus clientes dentro.",
-        "flow": [
-          "Tu proceso tal como es",
-          "Prototipo funcionando en semanas",
-          "Sistema en el aire con tus clientes"
-        ],
-        "tech": [
-          "Next.js",
-          "Supabase",
-          "multi-tenant"
-        ],
-        "detail": "Productos como recepción médica y asistente jurídico, del MVP al sistema en producción: base multi-tenant, autenticación, panel de administración y despliegue continuo."
+        "title": "Una marca que crece sin depender de anuncios",
+        "desc": "Posicionamiento, contenido y alianzas trabajando juntos, para que la gente correcta conozca, siga y busque tu empresa.",
+        "proof": "Goa Shantti, de 0 a 50 mil seguidores sin pauta pagada."
       },
       {
-        "title": "Respuestas sacadas de tus propios documentos",
-        "desc": "La IA deja de inventar y pasa a responder con base en tus contratos, manuales y planillas.",
-        "flow": [
-          "Tus contratos, manuales y planillas",
-          "Indexados y buscables por sentido",
-          "Respuesta con la fuente adjunta"
-        ],
-        "tech": [
-          "RAG",
-          "pgvector",
-          "búsqueda semántica"
-        ],
-        "detail": "Indexo tus documentos en embeddings y le sirvo al modelo el fragmento correcto en el momento de la pregunta. pgvector en Supabase, recorte por sección y la fuente citada junto a la respuesta, para que puedas verificar de dónde salió."
+        "title": "Evento lleno y bien operado",
+        "desc": "De la negociación con el artista a la puerta abierta a la hora: difusión, equipo, proveedores y patrocinadores bajo un solo mando.",
+        "proof": "más de 1.000 eventos, con equipos de hasta 100 personas."
       },
       {
-        "title": "El trabajo repetitivo sale de tus manos",
-        "desc": "Esa tarea de llevar datos de un sistema a otro pasa a ocurrir sola, conectando las herramientas que ya usas.",
-        "flow": [
-          "El dato entra en un sistema",
-          "El flujo se dispara solo",
-          "Llega listo al otro"
-        ],
+        "title": "Campaña que se vuelve resultado en el conteo",
+        "desc": "Estrategia, creación y rutina de publicación guiadas por una meta clara. Con IA, cada pieza sale al ritmo que la campaña pide.",
+        "proof": "João Gonçalves, 43.720 votos, la mayor votación de su historia."
+      },
+      {
+        "title": "Tu equipo libre del trabajo repetido",
+        "desc": "Copiar datos, armar planillas, enviar recordatorios: lo que hoy toma horas pasa a ocurrir solo, y tu equipo vuelve a cuidar clientes.",
+        "proof": "Captando, que investiga y organiza patrocinadores para eventos.",
         "tech": [
           "n8n",
           "APIs REST",
@@ -136,64 +115,19 @@
         "detail": "Flujos de varias etapas en n8n, con manejo de errores y reprocesamiento, integrando CRM, planilla, correo y WhatsApp. Lo que hoy es copiar y pegar se vuelve un disparador."
       },
       {
-        "title": "Imagen y video al ritmo de la campaña",
-        "desc": "Piezas de marketing y activación producidas con IA, a escala, sin trabar el cronograma esperando una ventana de producción.",
-        "flow": [
-          "Briefing de la campaña",
-          "Generación dirigida con IA",
-          "Pieza lista dentro del plazo"
-        ],
-        "tech": [
-          "Veo",
-          "Runway",
-          "Midjourney",
-          "ComfyUI"
-        ],
-        "detail": "Dirección, generación y finalización de imagen, video y audio con IA, incluyendo pipelines propios en ComfyUI para mantener la consistencia de marca entre las piezas."
-      },
-      {
-        "title": "Sitios e interfaces que convierten",
-        "desc": "Landing pages y productos digitales diseñados para ser claros para quien los usa y vender para quien paga.",
-        "flow": [
-          "Quién lo usa y qué necesita",
-          "Diseño y código en la misma mano",
-          "Página que convierte"
-        ],
+        "title": "Un sistema a la medida de tu empresa",
+        "desc": "Cuando nada listo sirve, diseño y construyo el tuyo, que incluso consulta tus contratos y documentos y responde con la fuente en mano.",
+        "proof": "Konklave y Captando, creados desde cero.",
         "tech": [
           "Next.js",
-          "Tailwind",
-          "design system"
+          "Supabase",
+          "multi-tenant"
         ],
-        "detail": "UX, UI y código en la misma mano: design system, accesibilidad, rendimiento y medición. Este sitio es un ejemplo del estándar."
+        "detail": "Productos como recepción médica y asistente jurídico, del MVP al sistema en producción: base multi-tenant, autenticación, panel de administración y despliegue continuo."
       }
-    ]
-  },
-  "howIWork": {
-    "label": "Diferenciales",
-    "heading": "Por qué yo",
-    "subtitle": "Lo que me separa de quien solo domina la parte técnica.",
-    "steps": [
-      {
-        "num": "01",
-        "title": "Operación + IA",
-        "desc": "15 años de marketing, eventos y operación real que potencian la IA que construyo. Entiendo el negocio antes de escribir la primera línea."
-      },
-      {
-        "num": "02",
-        "title": "Diseño, construyo y entrego",
-        "desc": "Del primer boceto al sistema en el aire, lo hace la misma persona. No lo paso a terceros."
-      },
-      {
-        "num": "03",
-        "title": "Productos funcionando, no diapositivas",
-        "desc": "Donna, Salud Inteligente y Konklave ya funcionando, con gente usándolos de verdad, seguridad y protección de datos en regla. No es una demostración."
-      },
-      {
-        "num": "04",
-        "title": "Ingeniero + creativo",
-        "desc": "Hago el motor por dentro, lo que piensa y busca en tus datos, y también la parte que se ve: imagen, video, marca. Los dos lados, integrados."
-      }
-    ]
+    ],
+    "lead": "No contratas una herramienta, contratas un problema resuelto. Estos son los que yo resuelvo.",
+    "proofLabel": "Ya lo hice"
   },
   "projects": {
     "label": "Portafolio",
@@ -203,21 +137,42 @@
     "inProduction": "en producción",
     "items": [
       {
-        "title": "Un abogado que no pierde más plazos",
-        "product": "Donna",
-        "desc": "Vigila los procesos en los sistemas judiciales, calcula los plazos solo y además muestra cómo suele decidir cada juez.",
+        "title": "El estudio que une creación y tecnología",
+        "product": "Ideaflow",
+        "desc": "Sitio de Ideaflow, mi empresa: nueve especialidades, proyectos realizados y un camino corto hasta la conversación por WhatsApp.",
         "tags": [
-          "saas",
-          "jurídico",
-          "multi-agente"
+          "sitio",
+          "marca",
+          "next.js"
         ],
         "tech": [
-          "SaaS multi-tenant",
-          "7 motores",
-          "protección de datos"
+          "Next.js",
+          "React"
         ],
-        "detail": "Siete motores independientes monitoreando los sistemas PJe y DJe, cálculo de plazos procesales y mapeo del perfil decisorio de los jueces, inteligencia que no existía hecha en el mercado. ~10k líneas, multi-tenant, en conformidad con la ley de protección de datos.",
-        "link": "https://github.com/lekosarmento/donna"
+        "detail": "Sitio editorial en Next.js, con dirección de arte de revista, paneles por especialidad y formulario que llega listo a WhatsApp.",
+        "link": "https://ideaflow.ia.br",
+        "image": "/images/previews/ideaflow.jpg",
+        "video": "/videos/produtos/ideaflow"
+      },
+      {
+        "title": "¿Quién puede patrocinar tu evento?",
+        "product": "Captando",
+        "desc": "Lee el PDF del proyecto, investiga empresas y explica por qué vale la pena contactar a cada una. Siempre con la fuente a la vista.",
+        "tags": [
+          "patrocinio",
+          "eventos",
+          "ia"
+        ],
+        "tech": [
+          "Next.js",
+          "Supabase",
+          "LLM"
+        ],
+        "detail": "Extracción del perfil del proyecto con la página de origen de cada dato, investigación de empresas, recomendación con criterios explicados y embudo de oportunidades. Lo que no tiene fuente queda marcado como vacío.",
+        "link": "",
+        "image": "/images/previews/captando.jpg",
+        "video": "/videos/produtos/captando",
+        "status": "uso interno"
       },
       {
         "title": "La recepción del consultorio, 24 horas",
@@ -255,22 +210,6 @@
         "link": "https://konklave-iota.vercel.app",
         "image": "/images/previews/konklave.jpg",
         "video": "/videos/produtos/konklave"
-      },
-      {
-        "title": "Contenido que se abastece solo",
-        "product": "AI Content Radar",
-        "desc": "Rastrea 33 fuentes todo el día, elige lo que interesa y entrega el texto listo para revisión.",
-        "tags": [
-          "automatización",
-          "pipeline"
-        ],
-        "tech": [
-          "pipeline autónomo",
-          "RSS",
-          "LLM"
-        ],
-        "detail": "Pipeline autónomo monitoreando 33 fuentes RSS, con filtro de relevancia y generación de contenido optimizado por LLMs, 24 horas al día.",
-        "link": ""
       },
       {
         "title": "Quién hace qué, en una sola pantalla",
@@ -313,21 +252,23 @@
   },
   "recruiters": {
     "label": "Para Reclutadores",
-    "heading": "Oportunidades en IA aplicada",
+    "heading": "Listo para la era agéntica",
     "moreDetails": "+ detalles técnicos",
     "lessDetails": "- recoger",
-    "body": "Ingeniero de IA aplicada, MBA en IA para Negocios y 15 años de operación antes de eso. Enfoque en agentes autónomos, automatizaciones y productos con LLM.",
+    "body": "Trabajo con agentes de IA que ejecutan tareas, usan herramientas y rinden cuentas, no solo con chat. Pruebo lo que sale, me quedo con lo que funciona y cambio cuando aparece algo mejor.",
     "stackLabel": "Stack que uso a diario",
     "stackGroups": [
       {
-        "group": "IA, Investigación & Agentes",
+        "group": "IA & Agentes",
         "items": [
           "Claude",
           "OpenAI",
           "Gemini",
           "Perplexity",
           "OpenRouter",
-          "Codex"
+          "Codex",
+          "GrokBot",
+          "Muse"
         ]
       },
       {
@@ -375,20 +316,12 @@
           "Heygen",
           "Higgsfield",
           "ComfyUI",
-          "ManusIA",
           "Canva AI"
         ]
       }
     ],
-    "projectsLabel": "Proyectos demostrables",
-    "projectsList": [
-      "Konklave: 29 agentes autónomos, votación ponderada, multi-agent orchestration",
-      "Salud Inteligente: SaaS multi-agente con 6 asistentes conectados vía WhatsApp API",
-      "AI Content Radar: pipeline autónomo monitoreando 33 fuentes RSS y generando insights por LLMs",
-      "GitHub: repositorios públicos con experimentos, aplicaciones prácticas y código propietario"
-    ],
     "lookingLabel": "Lo que busco",
-    "lookingBody": "Posiciones enfocadas en ingeniería de IA aplicada, agentes autónomos o desarrollo de productos basados en LLMs.",
+    "lookingBody": "Proyectos y posiciones donde IA, marketing y eventos se encuentran: liderar una marca, un lanzamiento o una operación en vivo con agentes de IA trabajando junto al equipo, de la estrategia al público en la puerta.",
     "closingLine": "¿Te gustó el repertorio? Agendemos una conversación por WhatsApp o LinkedIn.",
     "cta_whatsapp": "Hablar conmigo por WhatsApp",
     "cta_linkedin": "LinkedIn",
@@ -423,23 +356,30 @@
       {
         "period": "2024–2026",
         "company": "Goa Shantti",
-        "role": "Director de marketing",
+        "role": "Head de Marketing y Eventos",
         "note": "De cero a 50 mil seguidores orgánicos, sin un peso de medios pagos.",
         "kind": "marketing"
       },
       {
-        "period": "2025–hoy",
-        "company": "Vertekia",
-        "role": "Fundador y builder de IA",
-        "note": "Agentes, automatizaciones y productos de IA en producción, del briefing al aire.",
-        "kind": "ia"
-      },
-      {
-        "period": "2026–hoy",
+        "period": "2026",
         "company": "ANENO",
         "role": "Gerente de proyectos",
         "note": "Activaciones de Jack Daniel's, Kwai y Brahma, equipos de 25 a 65 por proyecto.",
         "kind": "marketing"
+      },
+      {
+        "period": "hoy",
+        "company": "Ideaflow",
+        "role": "Fundador y director",
+        "note": "Estrategia, creación y tecnología, con el equipo adecuado para cada proyecto.",
+        "kind": "ia"
+      },
+      {
+        "period": "hoy",
+        "company": "Helsinki Eventos",
+        "role": "Productor de eventos",
+        "note": "Planificación y producción de eventos.",
+        "kind": "producao"
       }
     ],
     "prev": "Etapa anterior de la línea de tiempo",
@@ -452,8 +392,8 @@
     "heading": "Formación académica",
     "items": [
       {
-        "title": "MBA en Inteligencia Artificial para Negocios",
-        "institution": "Saint Paul / EXAME",
+        "title": "MBA en AI Engineer, LLMOps y Data Platform",
+        "institution": "UNIESP",
         "status": "En curso"
       },
       {
@@ -483,13 +423,19 @@
     ]
   },
   "finalCta": {
-    "heading": "¿Quieres optimizar tu operación con agentes de IA y automatizaciones?",
-    "subtitle": "Puedo diseñar e implementar tu sistema en pocas semanas.",
+    "heading": "Cuéntame qué quieres resolver.",
+    "subtitle": "Puede ser una marca, un evento o una operación que necesita IA. Escríbeme por WhatsApp y empezamos por la conversación.",
     "cta_whatsapp": "Hablar por WhatsApp",
     "cta_email": "Enviar e-mail",
     "cta_linkedin": "LinkedIn",
     "cta_github": "GitHub",
-    "cta_instagram": "Instagram"
+    "cta_instagram": "Instagram",
+    "copy": "Copiar e-mail",
+    "copied": "E-mail copiado",
+    "phoneLabel": "Teléfono y WhatsApp",
+    "emailLabel": "E-mail",
+    "baseLabel": "Base",
+    "networksLabel": "Redes"
   },
   "footer": {
     "identity": "Leko · José Werkley Sarmento Dias",
@@ -514,17 +460,17 @@
       "chat": "💬 Hablar con él ahora",
       "close": "Cerrar",
       "steps": {
-        "inicio": "Esta es mi carta de presentación: estrategia de IA para marketing, creatividad y productividad. Ven conmigo y te muestro qué significa en la práctica.",
+        "inicio": "Este es el resumen: marketing, eventos e IA trabajando para que tu empresa crezca. Ven conmigo y te muestro lo que ya hice.",
         "sobre": "Antes del código hubo escenario: 15 años en marketing y eventos, más de 1.000 producciones para marcas como Jack Daniel's, Red Bull y Ambev. De ahí viene mi forma de resolver problemas.",
-        "tese": "Mi tesis cabe en tres palabras: estrategia que funciona. Lo que diseño, lo pongo en producción. Las diapositivas bonitas no pagan las cuentas.",
-        "construo": "Esto es lo que construyo: atención que no duerme, sistemas a medida para lo que no encuentras hecho, respuestas sacadas de tus propios documentos, trabajo repetitivo saliendo de tus manos y la capa creativa encima, imagen y video al ritmo de la campaña.",
-        "diferenciais": "¿Por qué yo y no una agencia? Porque aquí quien entiende el negocio, diseña la solución y escribe el código es la misma persona.",
-        "portfolio": "Productos reales, funcionando ahora: Donna en el sector jurídico, Salud Inteligente en medicina, Konklave con 29 agentes debatiendo entre sí. Nada de pruebas de concepto.",
+        "tese": "Mi tesis es simple: pensar antes de aplicar IA. Primero el problema, después la herramienta.",
+        "construo": "Esto es lo que ganas en la práctica: cliente atendido al momento, marca creciendo, evento lleno, campaña con resultado y equipo libre del trabajo repetido.",
+        "portfolio": "Proyectos que creé: el sitio de Ideaflow, Captando para patrocinio de eventos, Saúde Inteligente y Konklave.",
         "experiencia": "La trayectoria completa está aquí: de la operación de grandes eventos a la ingeniería de IA aplicada.",
-        "formacao": "Base académica también: MBA en IA para Negocios y estudio continuo, porque esta área no espera a nadie.",
+        "formacao": "Base académica también: MBA en AI Engineer, LLMOps y Data Platform, y estudio continuo, porque esta área no espera a nadie.",
         "stack": "Mis herramientas de todos los días: Claude, OpenAI, Gemini, n8n, Supabase, Next.js y el arsenal creativo con IA. Por cierto, yo mismo estoy hecho con una de ellas.",
         "contato": "¡Y eso es todo! Si algo aquí tuvo sentido para tu negocio, este es el camino. O mejor: ¿quieres hablar conmigo ahora mismo? Pregúntame lo que quieras.",
-        "resultados": "Y marketing no es solo mi pasado: es resultado con número. De cero a 50 mil seguidores orgánicos, más de mil eventos producidos y una operación con más de cien personas."
+        "resultados": "Números con nombre y apellido: 43.720 votos en la campaña de João Gonçalves, una marca de 0 a 50 mil seguidores y más de mil eventos.",
+        "palco": "Empiezo por el escenario: estos son algunos de los nombres que llevé, de Alok y Luan Santana a Paulo Gustavo y la profesora Lúcia Helena Galvão."
       }
     },
     "chat": {
@@ -539,12 +485,23 @@
       "label": "Hablar con el agente de Leko"
     }
   },
+  "palco": {
+    "label": "Escenario",
+    "heading": "A quiénes llevé al escenario",
+    "lead": "Música, humor y conferencias. Negociar, producir y abrir la casa a la hora.",
+    "musicos": "Músicos",
+    "humoristas": "Humoristas",
+    "palestrantes": "Conferencistas",
+    "credits": "Créditos de las fotos",
+    "adapted": "Fotos adaptadas: recorte y tratamiento de color."
+  },
   "resultados": {
     "label": "Resultados",
     "heading": "Marketing que se volvió número",
-    "lead": "Lo que ya manejé con marca, equipo y presupuesto de verdad.",
+    "lead": "Lo que ya manejé con marca, campaña, equipo y presupuesto de verdad.",
     "areasLabel": "Lo que estaba en mis manos",
     "areas": [
+      "campaña electoral",
       "posicionamiento de marca",
       "crecimiento orgánico",
       "calendario de eventos",
@@ -553,6 +510,16 @@
       "activación de marca"
     ],
     "items": [
+      {
+        "value": "43.720",
+        "label": "votos en las urnas",
+        "context": "Campaña 2026 de João Gonçalves, la mayor votación en la historia del diputado"
+      },
+      {
+        "value": "42 → 57 mil",
+        "label": "seguidores en 4 meses",
+        "context": "João Gonçalves, durante la campaña"
+      },
       {
         "value": "0 → 50 mil",
         "label": "seguidores orgánicos",

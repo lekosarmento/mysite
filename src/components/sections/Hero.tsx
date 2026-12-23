@@ -3,6 +3,8 @@
 import { motion, MotionConfig } from "framer-motion";
 import { useLanguage } from "@/lib/LanguageContext";
 import { useLoading } from "@/lib/LoadingContext";
+import { SCENES } from "@/components/deck/scenes";
+import { sceneScrollTop } from "@/components/deck/useDeck";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -18,7 +20,11 @@ export function Hero() {
   const { loading } = useLoading();
   const ready = !loading;
 
-  const headlineWords = t("hero.headline").split(" ");
+  // uma linha por \n: cada uma sobe de trás da própria máscara
+  const headlineLines = (t("hero.headline") as string).split("\n");
+
+  const verPalco = () =>
+    window.scrollTo({ top: sceneScrollTop(SCENES.findIndex((s) => s.id === "palco")), behavior: "smooth" });
 
   const container = {
     hidden: {},
@@ -51,14 +57,14 @@ export function Hero() {
         </motion.div>
 
         <motion.h1
-          className="big"
-          style={{ marginTop: 22 }}
+          className="big hero-h"
+          style={{ marginTop: 18 }}
           variants={container}
           initial="hidden"
           animate={ready ? "visible" : "hidden"}
         >
-          {headlineWords.map((w: string, i: number) => (
-            <span key={i} className="block overflow-hidden pb-[0.05em]">
+          {headlineLines.map((w, i) => (
+            <span key={i} className="block overflow-hidden pb-[0.14em] -mb-[0.1em]">
               <motion.span variants={lineV} className="block">
                 {w}
               </motion.span>
@@ -67,14 +73,33 @@ export function Hero() {
         </motion.h1>
 
         <motion.p
-          className="sub"
-          style={{ marginTop: 24 }}
+          className="sub hero-sub"
+          style={{ marginTop: 22 }}
           initial={{ opacity: 0, y: 20 }}
           animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 1, ease: EASE, delay: 0.55 }}
         >
           {t("hero.subtitle")}
         </motion.p>
+
+        <motion.div
+          className="pills"
+          initial={{ opacity: 0, y: 20 }}
+          animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+          transition={{ duration: 1, ease: EASE, delay: 0.7 }}
+        >
+          <a
+            className="pill solid"
+            href="https://wa.me/5583981741213?text=Oi%20Leko%2C%20vim%20pelo%20site"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t("hero.cta_primary")}
+          </a>
+          <button type="button" className="pill" onClick={verPalco}>
+            {t("hero.cta_secondary")}
+          </button>
+        </motion.div>
       </div>
 
       {/* HUD */}

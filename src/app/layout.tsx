@@ -47,11 +47,6 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   alternates: {
     canonical: "https://leko.ia.br",
-    languages: {
-      "pt-BR": "https://leko.ia.br",
-      "en": "https://leko.ia.br/en",
-      "es": "https://leko.ia.br/es",
-    },
   },
 };
 

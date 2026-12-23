@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // 90 é usado nos retratos da cena Palco
+  images: { qualities: [75, 90] },
 };
 
 export default nextConfig;

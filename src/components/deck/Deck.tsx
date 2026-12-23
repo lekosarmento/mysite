@@ -11,24 +11,24 @@ import { Hero } from "@/components/sections/Hero";
 import { Sobre } from "@/components/sections/Sobre";
 import { Statement } from "@/components/sections/Statement";
 import { Products } from "@/components/sections/WhatsAppAgent";
-import { HowIWork } from "@/components/sections/HowIWork";
 import { Projetos } from "@/components/sections/Projetos";
 import { Experience } from "@/components/sections/Experience";
 import { Education } from "@/components/sections/Education";
 import { Recruiters } from "@/components/sections/Recruiters";
 import { Resultados } from "@/components/sections/Resultados";
+import { Palco } from "@/components/sections/Palco";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 
 // As 11 cenas do deck, na ordem de SCENES.
-// (Products = "O que eu construo"; HowIWork = "Diferenciais"; Projetos = "Portfólio".)
+// (Products = "O resultado que eu entrego"; Projetos = "Portfólio".)
 const REGISTRY: Record<string, React.ComponentType> = {
   inicio: Hero,
   sobre: Sobre,
   tese: Statement,
   construo: Products,
-  diferenciais: HowIWork,
   portfolio: Projetos,
   resultados: Resultados,
+  palco: Palco,
   experiencia: Experience,
   formacao: Education,
   stack: Recruiters,

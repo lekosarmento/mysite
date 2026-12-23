@@ -2,7 +2,7 @@
   "preloader": {
     "init": "Initializing architecture",
     "ready": "Ready to explore",
-    "tagline": "Strategy that ships."
+    "tagline": "Think before you apply AI."
   },
   "menu": {
     "open": "Menu",
@@ -18,12 +18,12 @@
     "pontuais": "On-demand",
     "processo": "Process",
     "construo": "Solutions",
-    "diferenciais": "Edge",
     "portfolio": "Portfolio",
     "formacao": "Education",
     "stack": "Stack",
     "foot": "João Pessoa, BR · Worldwide",
-    "resultados": "Results"
+    "resultados": "Results",
+    "palco": "Stage"
   },
   "nav": {
     "sobre": "About",
@@ -33,18 +33,20 @@
     "contato": "Contact"
   },
   "hero": {
-    "headline": "José Werkley",
-    "kicker": "Marketing and AI, from positioning to the system going live",
-    "subtitle": "I don't come from the lab, I come from the field. I build AI agents, automation and products that work outside the demo.",
+    "headline": "Marketing, events\nand AI to help your\nbusiness grow.",
+    "kicker": "Leko Sarmento · 15 years of marketing and events, now with AI",
+    "subtitle": "I've filled theaters with some of Brazil's biggest comedians, taken a brand from 0 to 50 thousand followers without ads and run a record-breaking election campaign. Today I combine that experience with artificial intelligence so your business attracts more people, serves them better and stops losing time on repetitive work.",
     "pill_empresa": "For Companies",
     "pill_recrutador": "For Recruiters",
     "pill_contato": "Get in Touch",
-    "scroll": "scroll to explore"
+    "scroll": "scroll to explore",
+    "cta_primary": "Talk about my project",
+    "cta_secondary": "See what I've done"
   },
   "statement": {
-    "line1": "Strategy",
-    "line2": "that ships.",
-    "caption": "Most people deliver strategy as slides. I deliver it running: agents live, automations active, products in production."
+    "line1": "Think before",
+    "line2": "you apply AI.",
+    "caption": "AI on top of a bad process only makes the mistake move faster. First I find out where your business loses customers, time and money. Then I decide what deserves AI, and what gets solved without it."
   },
   "credentials": {
     "label": "Track record with brands like"
@@ -65,24 +67,20 @@
       },
       {
         "value": "MBA",
-        "label": "AI for Business"
+        "label": "AI Engineer and LLMOps"
       }
     ]
   },
   "products": {
-    "label": "Solutions",
-    "heading": "What I build",
+    "label": "What you get",
+    "heading": "The results I deliver",
     "moreDetails": "+ how it works",
     "lessDetails": "− collapse",
     "items": [
       {
-        "title": "An agent that never sleeps",
-        "desc": "Answers, triages and books on your customer's WhatsApp at any hour. When a case needs a human, it hands it to you.",
-        "flow": [
-          "Customer messages on WhatsApp",
-          "Agent triages, answers and books",
-          "Hard cases come to you"
-        ],
+        "title": "Customers answered right away, even at dawn",
+        "desc": "Whoever writes on WhatsApp gets an answer and leaves with a booking. Your team steps in only when the case calls for a person.",
+        "proof": "Saúde Inteligente, a clinic front desk that runs 24 hours.",
         "tech": [
           "WhatsApp API",
           "LLM",
@@ -91,43 +89,24 @@
         "detail": "An agent wired to the WhatsApp Cloud API, with conversation memory, intent classification and escalation rules. When the subject falls outside what it handles, the conversation goes to a person with the history attached."
       },
       {
-        "title": "The system your company can't buy off the shelf",
-        "desc": "When no ready-made tool fits, I build yours, from the first prototype to the system running with your customers inside it.",
-        "flow": [
-          "Your process exactly as it is",
-          "A prototype running in weeks",
-          "System live with your customers"
-        ],
-        "tech": [
-          "Next.js",
-          "Supabase",
-          "multi-tenant"
-        ],
-        "detail": "Products like a medical front desk and a legal assistant, from MVP to production: multi-tenant database, authentication, admin panel and continuous deployment."
+        "title": "A brand that grows without relying on ads",
+        "desc": "Positioning, content and partnerships working together, so the right people discover, follow and seek out your business.",
+        "proof": "Goa Shantti, from 0 to 50 thousand followers with zero paid media."
       },
       {
-        "title": "Answers pulled from your own documents",
-        "desc": "The AI stops making things up and starts answering from your contracts, manuals and spreadsheets.",
-        "flow": [
-          "Your contracts, manuals and spreadsheets",
-          "Indexed and searchable by meaning",
-          "An answer with its source attached"
-        ],
-        "tech": [
-          "RAG",
-          "pgvector",
-          "semantic search"
-        ],
-        "detail": "I index your documents as embeddings and serve the right passage to the model at question time. pgvector on Supabase, section-level chunking and the source cited alongside the answer, so you can check where it came from."
+        "title": "A full, well-run event",
+        "desc": "From negotiating with the artist to opening the doors on time: promotion, crew, suppliers and sponsors under one command.",
+        "proof": "more than 1,000 events, with teams of up to 100 people."
       },
       {
-        "title": "Repetitive work leaves your hands",
-        "desc": "That task of carrying data from one system to another starts happening on its own, wiring together the tools you already use.",
-        "flow": [
-          "Data lands in one system",
-          "The flow fires on its own",
-          "It arrives ready in the other"
-        ],
+        "title": "A campaign that shows up in the count",
+        "desc": "Strategy, creative and publishing driven by one clear goal. With AI, each piece ships at the pace the campaign demands.",
+        "proof": "João Gonçalves, 43,720 votes, the highest tally of his career."
+      },
+      {
+        "title": "Your team free from repetitive work",
+        "desc": "Copying data, building spreadsheets, sending reminders: what takes hours today starts happening by itself, and your team goes back to customers.",
+        "proof": "Captando, which researches and organizes event sponsors.",
         "tech": [
           "n8n",
           "REST APIs",
@@ -136,64 +115,19 @@
         "detail": "Multi-step flows in n8n, with error handling and reprocessing, connecting CRM, spreadsheets, email and WhatsApp. What is copy and paste today becomes a trigger."
       },
       {
-        "title": "Image and video at campaign speed",
-        "desc": "Marketing and activation assets produced with AI, at scale, without stalling the schedule waiting on a production slot.",
-        "flow": [
-          "Campaign brief",
-          "Art-directed AI generation",
-          "Asset delivered on schedule"
-        ],
-        "tech": [
-          "Veo",
-          "Runway",
-          "Midjourney",
-          "ComfyUI"
-        ],
-        "detail": "Art direction, generation and finishing of image, video and audio with AI, including custom ComfyUI pipelines to hold brand consistency across the assets."
-      },
-      {
-        "title": "Sites and interfaces that convert",
-        "desc": "Landing pages and digital products designed to be clear for the people using them and to sell to the people paying.",
-        "flow": [
-          "Who uses it and what they need",
-          "Design and code in the same hands",
-          "A page that converts"
-        ],
+        "title": "A system shaped around your business",
+        "desc": "When nothing off the shelf fits, I design and build yours, including one that reads your contracts and documents and answers with the source in hand.",
+        "proof": "Konklave and Captando, built from scratch.",
         "tech": [
           "Next.js",
-          "Tailwind",
-          "design system"
+          "Supabase",
+          "multi-tenant"
         ],
-        "detail": "UX, UI and code in the same hands: design system, accessibility, performance and measurement. This site is an example of the standard."
+        "detail": "Products like a medical front desk and a legal assistant, from MVP to production: multi-tenant database, authentication, admin panel and continuous deployment."
       }
-    ]
-  },
-  "howIWork": {
-    "label": "Edge",
-    "heading": "Why me",
-    "subtitle": "What sets me apart from those who only master the technical side.",
-    "steps": [
-      {
-        "num": "01",
-        "title": "Operations + AI",
-        "desc": "15 years of marketing, events and real operations feeding the AI I build. I understand the business before writing the first line."
-      },
-      {
-        "num": "02",
-        "title": "I design, build and ship",
-        "desc": "From the first sketch to the system going live, it's the same person doing it. I don't hand it off."
-      },
-      {
-        "num": "03",
-        "title": "Products running, not slides",
-        "desc": "Donna, Smart Health and Konklave already running, with real people using them, security and data compliance in order. Not a demo."
-      },
-      {
-        "num": "04",
-        "title": "Engineer + creative",
-        "desc": "I build the engine underneath, the part that thinks and searches your data, and also the part people see: image, video, brand. Both sides, integrated."
-      }
-    ]
+    ],
+    "lead": "You don't hire a tool, you hire a solved problem. These are the ones I solve.",
+    "proofLabel": "Done it"
   },
   "projects": {
     "label": "Portfolio",
@@ -203,21 +137,42 @@
     "inProduction": "in production",
     "items": [
       {
-        "title": "A lawyer who never misses a deadline again",
-        "product": "Donna",
-        "desc": "Watches the cases on the court systems, works out the deadlines on its own and shows how each judge tends to rule.",
+        "title": "The studio where creative meets technology",
+        "product": "Ideaflow",
+        "desc": "The website of Ideaflow, my company: nine specialties, completed projects and a short path to a WhatsApp conversation.",
         "tags": [
-          "saas",
-          "legal",
-          "multi-agent"
+          "website",
+          "brand",
+          "next.js"
         ],
         "tech": [
-          "multi-tenant SaaS",
-          "7 engines",
-          "data compliance"
+          "Next.js",
+          "React"
         ],
-        "detail": "Seven independent engines monitoring the PJe and DJe court systems, procedural deadline calculation and profiling of how judges decide, intelligence that wasn't available off the shelf. ~10k lines, multi-tenant, compliant with Brazil's data protection law.",
-        "link": "https://github.com/lekosarmento/donna"
+        "detail": "Editorial site in Next.js with magazine-style art direction, panels per specialty and a form that lands ready-made in WhatsApp.",
+        "link": "https://ideaflow.ia.br",
+        "image": "/images/previews/ideaflow.jpg",
+        "video": "/videos/produtos/ideaflow"
+      },
+      {
+        "title": "Who could sponsor your event?",
+        "product": "Captando",
+        "desc": "Reads the project PDF, researches companies and explains why each one is worth approaching. Always with the source in sight.",
+        "tags": [
+          "sponsorship",
+          "events",
+          "ai"
+        ],
+        "tech": [
+          "Next.js",
+          "Supabase",
+          "LLM"
+        ],
+        "detail": "Extracts the project profile with the source page for every fact, researches companies, recommends with explained criteria and tracks opportunities. Anything without a source is flagged as a gap.",
+        "link": "",
+        "image": "/images/previews/captando.jpg",
+        "video": "/videos/produtos/captando",
+        "status": "internal use"
       },
       {
         "title": "The clinic's front desk, 24 hours a day",
@@ -255,22 +210,6 @@
         "link": "https://konklave-iota.vercel.app",
         "image": "/images/previews/konklave.jpg",
         "video": "/videos/produtos/konklave"
-      },
-      {
-        "title": "Content that feeds itself",
-        "product": "AI Content Radar",
-        "desc": "Sweeps 33 sources all day, picks what matters and delivers the text ready for review.",
-        "tags": [
-          "automation",
-          "pipeline"
-        ],
-        "tech": [
-          "autonomous pipeline",
-          "RSS",
-          "LLM"
-        ],
-        "detail": "An autonomous pipeline monitoring 33 RSS sources, with a relevance filter and LLM-optimized content generation, 24 hours a day.",
-        "link": ""
       },
       {
         "title": "Who does what, on a single screen",
@@ -313,21 +252,23 @@
   },
   "recruiters": {
     "label": "For Recruiters",
-    "heading": "Opportunities in Applied AI",
+    "heading": "Ready for the agentic era",
     "moreDetails": "+ technical details",
     "lessDetails": "- collapse",
-    "body": "Applied AI engineer, MBA in AI for Business and 15 years of operations before that. Focused on autonomous agents, automation and LLM-based products.",
+    "body": "I work with AI agents that carry out tasks, use tools and report back, not just chat. I test what comes out, keep what works and switch when something better appears.",
     "stackLabel": "Stack I use daily",
     "stackGroups": [
       {
-        "group": "AI, Research & Agents",
+        "group": "AI & Agents",
         "items": [
           "Claude",
           "OpenAI",
           "Gemini",
           "Perplexity",
           "OpenRouter",
-          "Codex"
+          "Codex",
+          "GrokBot",
+          "Muse"
         ]
       },
       {
@@ -375,20 +316,12 @@
           "Heygen",
           "Higgsfield",
           "ComfyUI",
-          "ManusIA",
           "Canva AI"
         ]
       }
     ],
-    "projectsLabel": "Demonstrable projects",
-    "projectsList": [
-      "Konklave: 29 autonomous agents, weighted voting, multi-agent orchestration",
-      "Smart Health: multi-agent SaaS with 6 assistants connected via WhatsApp API",
-      "AI Content Radar: autonomous pipeline monitoring 33 RSS sources and generating insights via LLMs",
-      "GitHub: public repositories with experiments, practical applications, and proprietary code"
-    ],
     "lookingLabel": "What I'm looking for",
-    "lookingBody": "Positions focused on applied AI engineering, autonomous agents, or LLM-based product development.",
+    "lookingBody": "Projects and roles where AI, marketing and events meet: leading a brand, a launch or a live operation with AI agents working alongside the team, from strategy to the crowd at the door.",
     "closingLine": "Like what you see? Let's schedule a call on WhatsApp or LinkedIn.",
     "cta_whatsapp": "Talk to me on WhatsApp",
     "cta_linkedin": "LinkedIn",
@@ -423,23 +356,30 @@
       {
         "period": "2024–2026",
         "company": "Goa Shantti",
-        "role": "Marketing Director",
+        "role": "Head of Marketing and Events",
         "note": "From zero to 50k organic followers, without a cent of paid media.",
         "kind": "marketing"
       },
       {
-        "period": "2025–now",
-        "company": "Vertekia",
-        "role": "Founder and AI builder",
-        "note": "Agents, automation and AI products in production, from brief to live.",
-        "kind": "ia"
-      },
-      {
-        "period": "2026–now",
+        "period": "2026",
         "company": "ANENO",
         "role": "Project Manager",
         "note": "Brand activations for Jack Daniel's, Kwai and Brahma, teams of 25 to 65 per project.",
         "kind": "marketing"
+      },
+      {
+        "period": "now",
+        "company": "Ideaflow",
+        "role": "Founder and director",
+        "note": "Strategy, creative and technology, with the right team for each project.",
+        "kind": "ia"
+      },
+      {
+        "period": "now",
+        "company": "Helsinki Eventos",
+        "role": "Event producer",
+        "note": "Event planning and production.",
+        "kind": "producao"
       }
     ],
     "prev": "Previous timeline entry",
@@ -452,8 +392,8 @@
     "heading": "Academic background",
     "items": [
       {
-        "title": "MBA in Artificial Intelligence for Business",
-        "institution": "Saint Paul / EXAME",
+        "title": "MBA in AI Engineering, LLMOps and Data Platform",
+        "institution": "UNIESP",
         "status": "In progress"
       },
       {
@@ -483,13 +423,19 @@
     ]
   },
   "finalCta": {
-    "heading": "Want to optimize your operations with AI agents and automations?",
-    "subtitle": "I can design and deploy your system in just a few weeks.",
+    "heading": "Tell me what you want to solve.",
+    "subtitle": "It could be a brand, an event or an operation that needs AI. Message me on WhatsApp and we'll start with a conversation.",
     "cta_whatsapp": "Talk on WhatsApp",
     "cta_email": "Send Email",
     "cta_linkedin": "LinkedIn",
     "cta_github": "GitHub",
-    "cta_instagram": "Instagram"
+    "cta_instagram": "Instagram",
+    "copy": "Copy email",
+    "copied": "Email copied",
+    "phoneLabel": "Phone and WhatsApp",
+    "emailLabel": "Email",
+    "baseLabel": "Based in",
+    "networksLabel": "Networks"
   },
   "footer": {
     "identity": "Leko · José Werkley Sarmento Dias",
@@ -514,17 +460,17 @@
       "chat": "💬 Chat with him now",
       "close": "Close",
       "steps": {
-        "inicio": "This is my calling card: AI strategy for marketing, creativity, and productivity. Come along and I'll show you what that means in practice.",
+        "inicio": "Here's the summary: marketing, events and AI working to grow your business. Come along and I'll show you what I've done.",
         "sobre": "Before the code, there was a stage: 15 years in marketing and events, 1,000+ productions for brands like Jack Daniel's, Red Bull, and Ambev. That's where my way of solving problems comes from.",
-        "tese": "My thesis fits in three words: strategy that ships. What I design, I put in production. Pretty slides don't pay the bills.",
-        "construo": "This is what I build: support that never sleeps, custom systems for what you can't buy ready-made, answers pulled from your own documents, repetitive work leaving your hands, and the creative layer on top, image and video at campaign speed.",
-        "diferenciais": "Why me and not an agency? Because here, the person who understands the business, designs the solution, and writes the code is the same person.",
-        "portfolio": "Real products, running right now: Donna in legal, Smart Health in medicine, Konklave with 29 AI agents debating each other. No proofs of concept.",
+        "tese": "My thesis is simple: think before you apply AI. The problem first, the tool second.",
+        "construo": "Here's what you get in practice: customers answered right away, a growing brand, a full event, a campaign with results and a team free from repetitive work.",
+        "portfolio": "Projects I created: the Ideaflow website, Captando for event sponsorship, Saúde Inteligente and Konklave.",
         "experiencia": "The full journey is here: from operating major events to applied AI engineering.",
-        "formacao": "Academic grounding too: an MBA in AI for Business and continuous study, because this field waits for no one.",
+        "formacao": "Academic grounding too: an MBA in AI Engineering, LLMOps and Data Platform, plus constant study, because this field waits for no one.",
         "stack": "My everyday tools: Claude, OpenAI, Gemini, n8n, Supabase, Next.js, and the AI creative arsenal. By the way, I'm built with one of them myself.",
         "contato": "And that's it! If anything here made sense for your business, this is the way. Or better: want to talk to me right now? Ask me anything.",
-        "resultados": "And marketing isn't just my past: it's results with numbers on them. From zero to 50 thousand organic followers, over a thousand events produced and an operation of more than a hundred people."
+        "resultados": "Numbers with a name attached: 43,720 votes in João Gonçalves' campaign, a brand from 0 to 50 thousand followers and over a thousand events.",
+        "palco": "I'll start with the stage: these are some of the names I've brought, from Alok and Luan Santana to Paulo Gustavo and professor Lúcia Helena Galvão."
       }
     },
     "chat": {
@@ -539,12 +485,23 @@
       "label": "Chat with Leko's agent"
     }
   },
+  "palco": {
+    "label": "Stage",
+    "heading": "Who I've brought to the stage",
+    "lead": "Music, comedy and talks. Negotiate, produce and open the doors on time.",
+    "musicos": "Musicians",
+    "humoristas": "Comedians",
+    "palestrantes": "Speakers",
+    "credits": "Photo credits",
+    "adapted": "Photos adapted: cropped and color treated."
+  },
   "resultados": {
     "label": "Results",
     "heading": "Marketing that turned into numbers",
-    "lead": "What I've actually run, with a real brand, a real team and a real budget.",
+    "lead": "What I've actually run, with real brands, campaigns, teams and budgets.",
     "areasLabel": "What I owned",
     "areas": [
+      "election campaigns",
       "brand positioning",
       "organic growth",
       "events calendar",
@@ -553,6 +510,16 @@
       "brand activation"
     ],
     "items": [
+      {
+        "value": "43,720",
+        "label": "votes at the ballot box",
+        "context": "João Gonçalves' 2026 campaign, the highest tally in the state deputy's history"
+      },
+      {
+        "value": "42k → 57k",
+        "label": "followers in 4 months",
+        "context": "João Gonçalves, during the campaign"
+      },
       {
         "value": "0 → 50k",
         "label": "organic followers",

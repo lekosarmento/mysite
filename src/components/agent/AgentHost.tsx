@@ -25,9 +25,9 @@ const TOUR_POSES: Record<string, (typeof POSES)[keyof typeof POSES]> = {
   sobre: POSES.explicando,
   tese: POSES.destacando,
   construo: POSES.explicando,
-  diferenciais: POSES.confiante,
   portfolio: POSES.apresentando,
   resultados: POSES.confiante,
+  palco: POSES.destacando,
   experiencia: POSES.explicando,
   formacao: POSES.neutro,
   stack: POSES.destacando,
@@ -139,6 +139,19 @@ export function AgentHost() {
   useEffect(() => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
   }, [msgs, sending]);
+
+  // O convite cobria o e-mail na cena de contato: chegando lá, ele recolhe
+  // pro launcher redondo.
+  useEffect(() => {
+    if (mode !== "invite") return;
+    const contato = document.getElementById("contato");
+    if (!contato) return;
+    const obs = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) setMode("idle");
+    }, { threshold: 0.25 });
+    obs.observe(contato);
+    return () => obs.disconnect();
+  }, [mode, setMode]);
 
   // ESC fecha chat/tour
   useEffect(() => {

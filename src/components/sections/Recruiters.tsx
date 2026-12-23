@@ -3,7 +3,7 @@
 import { useLanguage } from "@/lib/LanguageContext";
 import { sceneNumber } from "@/components/deck/scenes";
 
-/** Cena 11 do deck (tema ink). Stack: body + grupos de stack + o que busco. */
+/** Cena do deck (tema paper2). Stack: body + grupos de stack + o que busco. */
 export function Recruiters() {
   const { t } = useLanguage();
   const groups = t("recruiters.stackGroups") as { group: string; items: string[] }[];

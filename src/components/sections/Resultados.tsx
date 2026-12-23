@@ -37,7 +37,7 @@ export function Resultados() {
       </h2>
       <p className="ed-lead rv">{t("resultados.lead")}</p>
 
-      <div className="res rv">
+      <div className="res res-5 rv">
         {itens.map((r, i) => (
           <div className="res-item" key={i}>
             <div className="res-value">{r.value}</div>

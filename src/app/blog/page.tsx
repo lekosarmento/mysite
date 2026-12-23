@@ -1,7 +1,12 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getAllPosts, BlogPost } from '@/lib/blog';
 import { Navbar } from "@/components/ui/Navbar";
 import { Footer } from "@/components/sections/Footer";
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/blog' },
+};
 
 function BlogCard({ post }: { post: BlogPost }) {
   return (
