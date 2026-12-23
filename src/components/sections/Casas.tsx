@@ -11,11 +11,12 @@ interface Casa {
   period: string;
   role: string;
   desc: string;
-  value: string;
-  label: string;
+  /** número da passagem, quando existe um */
+  value?: string;
+  label?: string;
 }
 
-/** Cena Casas (tema terra): Skybar e Goa Shantti, onde o Leko foi gestor. */
+/** Cena Casas (tema terra): as casas em que o Leko trabalhou por dentro, em ordem de data. */
 export function Casas() {
   const { t } = useLanguage();
   const items = t("casas.items") as Casa[];
@@ -32,15 +33,15 @@ export function Casas() {
         {items.map((c) => (
           <article key={c.name}>
             <div className="casa-foto">
-              <Image src={c.image} alt="" fill quality={90} sizes="(max-width: 820px) 90vw, 45vw" />
+              <Image src={c.image} alt="" fill quality={90} sizes="(max-width: 820px) 90vw, 30vw" />
               <h3 className="casa-nome">{c.name}</h3>
             </div>
             <div className="casa-info">
               <div>
-                <p className="casa-papel">{c.role} · {c.period}</p>
+                <p className="casa-papel">{c.role}<span>{c.period}</span></p>
                 <p className="casa-desc">{c.desc}</p>
               </div>
-              <p className="casa-num"><strong>{c.value}</strong> {c.label}</p>
+              {c.value && <p className="casa-num"><strong>{c.value}</strong> {c.label}</p>}
             </div>
           </article>
         ))}

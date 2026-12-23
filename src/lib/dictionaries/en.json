@@ -341,6 +341,13 @@
         "kind": "marketing"
       },
       {
+        "period": "2015–2017",
+        "company": "Pink Elephant",
+        "role": "Promoter",
+        "note": "Promotion and guest relations for the venue.",
+        "kind": "marketing"
+      },
+      {
         "period": "until 2020",
         "company": "Helsinki Eventos",
         "role": "Head of production",
@@ -472,7 +479,7 @@
         "contato": "And that's it! If anything here made sense for your business, this is the way. Or better: want to talk to me right now? Ask me anything.",
         "resultados": "Numbers with a name attached: 43,720 votes in João Gonçalves' campaign, a brand from 0 to 50 thousand followers and over a thousand events.",
         "palco": "I'll start with the stage: these are some of the names I've brought, from Alok and Luan Santana to Paulo Gustavo and professor Lúcia Helena Galvão.",
-        "casas": "These are the venues I helped grow from the inside: Skybar, with over a thousand events, and Goa Shantti, from 0 to 50 thousand followers."
+        "casas": "These are the venues I worked in from the inside: promoter at Pink Elephant, managing partner at Skybar, with over a thousand events, and Head of Marketing at Goa Shantti, from 0 to 50 thousand followers."
       }
     },
     "chat": {
@@ -542,9 +549,16 @@
   "casas": {
     "label": "Venues",
     "heading": "The venues I helped grow",
-    "lead": "This wasn't agency work. I was on the inside, accountable for brand, calendar and results.",
+    "lead": "This wasn't agency work. I was on the inside, from promoter to managing partner.",
     "credit": "Goa Shantti photo: Alécio Barrêto.",
     "items": [
+      {
+        "name": "Pink Elephant",
+        "image": "/images/casas/pink-elephant.webp",
+        "period": "2015–2017",
+        "role": "Promoter",
+        "desc": "Promotion and guest relations for the venue."
+      },
       {
         "name": "Skybar",
         "image": "/images/casas/skybar.webp",

@@ -341,6 +341,13 @@
         "kind": "marketing"
       },
       {
+        "period": "2015–2017",
+        "company": "Pink Elephant",
+        "role": "Promotor",
+        "note": "Difusión y relación con el público de la casa.",
+        "kind": "marketing"
+      },
+      {
         "period": "hasta 2020",
         "company": "Helsinki Eventos",
         "role": "Director de producción",
@@ -472,7 +479,7 @@
         "contato": "¡Y eso es todo! Si algo aquí tuvo sentido para tu negocio, este es el camino. O mejor: ¿quieres hablar conmigo ahora mismo? Pregúntame lo que quieras.",
         "resultados": "Números con nombre y apellido: 43.720 votos en la campaña de João Gonçalves, una marca de 0 a 50 mil seguidores y más de mil eventos.",
         "palco": "Empiezo por el escenario: estos son algunos de los nombres que llevé, de Alok y Luan Santana a Paulo Gustavo y la profesora Lúcia Helena Galvão.",
-        "casas": "Estas son las casas que ayudé a crecer desde dentro: Skybar, con más de mil eventos, y Goa Shantti, de 0 a 50 mil seguidores."
+        "casas": "Estas son las casas en las que trabajé desde dentro: promotor en Pink Elephant, socio gestor en Skybar, con más de mil eventos, y Head de Marketing en Goa Shantti, de 0 a 50 mil seguidores."
       }
     },
     "chat": {
@@ -542,9 +549,16 @@
   "casas": {
     "label": "Casas",
     "heading": "Las casas que hice crecer",
-    "lead": "No fue trabajo de agencia. Yo estaba dentro, respondiendo por marca, agenda y resultado.",
+    "lead": "No fue trabajo de agencia. Yo estaba dentro de la casa, de promotor a socio gestor.",
     "credit": "Foto de Goa Shantti: Alécio Barrêto.",
     "items": [
+      {
+        "name": "Pink Elephant",
+        "image": "/images/casas/pink-elephant.webp",
+        "period": "2015–2017",
+        "role": "Promotor",
+        "desc": "Difusión y relación con el público de la casa."
+      },
       {
         "name": "Skybar",
         "image": "/images/casas/skybar.webp",

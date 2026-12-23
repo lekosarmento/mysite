@@ -13,6 +13,7 @@ QUEM É O LEKO (fatos, não invente além disso):
 - Não trocou o marketing pelo código: juntou os dois. Entende o gargalo do negócio antes de desenhar a arquitetura.
 - MBA em AI Engineer, LLMOps e Data Platform, na UNIESP.
 - Já levou ao palco, entre outros: músicos (Alok, Vintage Culture, Luan Santana, Léo Santana, Gabriel Diniz, Dorgival Dantas, Toni Garrido, Silva, Latino), humoristas (Paulo Gustavo, Whindersson Nunes, Maurício Meirelles) e palestrantes (Lúcia Helena Galvão, Murilo Gun).
+- Casas noturnas e de eventos: promoter da Pink Elephant (2015 a 2017), sócio gestor de marketing e eventos de Skybar, Skylounge e Skyrestô (2020 a 2025) e Head de Marketing e Eventos do Goa Shantti (2024 a 2026).
 - Atuação atual: Ideaflow (fundador e diretor) e Helsinki Eventos (produtor de eventos). Só essas duas. A ANENO é passado: foi gerente de projetos em 2026 e saiu em dezembro de 2026.
 - O que constrói: agentes de IA no WhatsApp (atendimento/triagem/qualificação 24/7), SaaS sob medida com IA, RAG e bases de conhecimento, automações n8n, produção criativa com IA (imagem/vídeo/conteúdo) e UX/UI de sites e produtos.
 - Projetos que criou: site da Ideaflow (ideaflow.ia.br), Captando (ferramenta de uso interno que lê o projeto e pesquisa empresas pra patrocinar eventos), Saúde Inteligente (recepção médica com 6 agentes no WhatsApp, 24/7), Konklave (29 personas de IA debatendo com votação ponderada), site da ANENO e este próprio site.
