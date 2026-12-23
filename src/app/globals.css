@@ -719,13 +719,14 @@
 
 /* ---- artistas (cena Palco) -------------------------------------------- */
 /* grade de 9 colunas que fecha sem buraco: DJs 9x2; cantores 7x2 (duas fotos
-   largas) + atores 2x2; humoristas 8x2 + palestrantes 1x2 */
+   largas) + atores 2x2; humoristas 9x2 (uma larga). Palestrantes ficam numa
+   fileira só deles, afastada, pra não parecerem humoristas */
 .palco { --gap: 12px; position: relative; z-index: 2; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 24px var(--gap); margin-top: clamp(18px, 3vh, 34px); margin-right: clamp(40px, 6vw, 96px); }
 .palco-djs { grid-column: 1 / -1; --cols: 9; }
 .palco-musicos { grid-column: span 7; --cols: 7; }
 .palco-atores { grid-column: span 2; --cols: 2; }
-.palco-humoristas { grid-column: span 8; --cols: 8; }
-.palco-palestrantes { grid-column: span 1; --cols: 1; }
+.palco-humoristas { grid-column: 1 / -1; --cols: 9; }
+.palco-palestrantes { grid-column: 1 / -1; --cols: 9; margin-top: 28px; }
 .palco-cat { font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; white-space: nowrap; border-bottom: 1px solid var(--hair); padding-bottom: 8px; margin-bottom: 14px; }
 .palco-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 14px var(--gap); }
 .palco-item { display: flex; flex-direction: column; }
@@ -733,6 +734,7 @@
 .palco-foto { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 6px; background: var(--ink); color: var(--cream); display: grid; place-items: center; font-weight: 800; font-size: 34px; letter-spacing: -0.03em; }
 /* a larga acompanha a altura das vizinhas em vez de ter proporção própria */
 .palco-larga .palco-foto { aspect-ratio: auto; flex: 1; }
+.palco-palestrantes .palco-foto { flex: none; aspect-ratio: 1.66; }
 .palco-foto img { object-fit: cover; filter: grayscale(1) sepia(0.22); transition: filter 0.35s ease; }
 .palco-item:hover .palco-foto img { filter: none; }
 .palco-nome { font-size: 13px; font-weight: 600; line-height: 1.25; margin-top: 6px; min-height: 2.5em; }
@@ -743,6 +745,9 @@
 @media (max-width: 820px) {
   .palco { grid-template-columns: 1fr; margin-right: 0; --gap: 10px; }
   .palco > section { grid-column: auto; --cols: 3; }
+  .palco > .palco-palestrantes { --cols: 2; }
+  .palco-palestrantes .palco-larga { grid-column: auto; }
+  .palco-palestrantes .palco-foto { aspect-ratio: 1.2; }
 }
 @media (prefers-reduced-motion: reduce) { .palco-foto img { transition: none; } }
 

@@ -43,66 +43,12 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:Vintage_Culture_in_2026.jpg",
         },
       },
-      {
-        slug: "kvsh",
-        nome: "KVSH",
-        credito: {
-          autor: "UB Tutorials",
-          licenca: "CC BY 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:KVSH_2019-11-08.jpg",
-        },
-      },
-      {
-        slug: "liu",
-        nome: "Liu",
-        credito: {
-          autor: "Pablo Diego from Pará de Minas, MG, Brazil",
-          licenca: "CC BY-SA 2.0",
-          licencaUrl: "https://creativecommons.org/licenses/by-sa/2.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Liu_(36736299093)_2.jpg",
-        },
-      },
-      {
-        slug: "bhaskar",
-        nome: "Bhaskar",
-        credito: {
-          autor: "Pablodiego15",
-          licenca: "CC BY-SA 4.0",
-          licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Bhaskar_Petrillo.jpg",
-        },
-      },
-      {
-        slug: "gui-boratto",
-        nome: "Gui Boratto",
-        credito: {
-          autor: "Dave Van den Eynde (GroovBird)",
-          licenca: "CC BY-SA 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Gui-boratto@ten-days-off-2008.jpg",
-        },
-      },
-      {
-        slug: "rooftime",
-        nome: "Rooftime",
-        credito: {
-          autor: "Rooftime",
-          licenca: "CC BY-SA 4.0",
-          licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Rooftime_highs_and_lows_laroc_club.jpg",
-        },
-      },
-      {
-        slug: "jesus-luz",
-        nome: "Jesus Luz",
-        credito: {
-          autor: "Gabriel Marchi",
-          licenca: "CC BY 2.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/2.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Jesus_Luz.jpg",
-        },
-      },
+      { slug: "kvsh", nome: "KVSH", foto: true },
+      { slug: "liu", nome: "Liu", foto: true },
+      { slug: "bhaskar", nome: "Bhaskar", foto: true },
+      { slug: "gui-boratto", nome: "Gui Boratto", foto: true },
+      { slug: "rooftime", nome: "Rooftime", foto: true },
+      { slug: "jesus-luz", nome: "Jesus Luz", foto: true },
       { slug: "dubdogz", nome: "Dubdogz", foto: true },
       { slug: "cat-dealers", nome: "Cat Dealers", foto: true },
       { slug: "bruno-be", nome: "Bruno Be", foto: true },
@@ -128,16 +74,7 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_(18072631074).jpg",
         },
       },
-      {
-        slug: "marilia-mendonca",
-        nome: "Marília Mendonça",
-        credito: {
-          autor: "Record Goiás",
-          licenca: "CC BY 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Marilia_Mendonca_Pecuaria_de_Goiania_2018_2.jpg",
-        },
-      },
+      { slug: "marilia-mendonca", nome: "Marília Mendonça", foto: true },
       {
         slug: "luan-santana",
         nome: "Luan Santana",
@@ -148,27 +85,8 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:2Z9A7852.jpg",
         },
       },
-      {
-        slug: "leo-santana",
-        nome: "Léo Santana",
-        credito: {
-          autor: "Nayana Magalhães/Secom GEA",
-          licenca: "CC BY 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:2023-10-08_Show_L%C3%A9o_Santana_LII_Expofeira_do_Amap%C3%A1_04.jpg",
-        },
-      },
-      {
-        slug: "matheus-e-kauan",
-        larga: true,
-        nome: "Matheus & Kauan",
-        credito: {
-          autor: "Record TV Goiás",
-          licenca: "CC BY-SA 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:MATHEUS_%26_KAUAN.jpg",
-        },
-      },
+      { slug: "leo-santana", nome: "Léo Santana", foto: true },
+      { slug: "matheus-e-kauan", larga: true, nome: "Matheus & Kauan", foto: true },
       {
         slug: "padre-fabio-de-melo",
         nome: "Padre Fábio de Melo",
@@ -190,16 +108,7 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:Adriana_Calcanhoto_Show.jpg",
         },
       },
-      {
-        slug: "gabriel-diniz",
-        nome: "Gabriel Diniz",
-        credito: {
-          autor: "Departamentos ISTAidsHV",
-          licenca: "CC BY 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Gabriel_Diniz.jpg",
-        },
-      },
+      { slug: "gabriel-diniz", nome: "Gabriel Diniz", foto: true },
       {
         slug: "dorgival-dantas",
         nome: "Dorgival Dantas",
@@ -219,26 +128,8 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:2022-07-03_anivers%C3%A1rio_de_210_anos_de_Pelotas_-_09.jpg",
         },
       },
-      {
-        slug: "silva",
-        nome: "Silva",
-        credito: {
-          autor: "Claudiafries",
-          licenca: "CC BY-SA 4.0",
-          licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Silva_foto_0008_.jpg",
-        },
-      },
-      {
-        slug: "latino",
-        nome: "Latino",
-        credito: {
-          autor: "Humor Multishow",
-          licenca: "CC BY 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Latino_in_2020.jpg",
-        },
-      },
+      { slug: "silva", nome: "Silva", foto: true },
+      { slug: "latino", nome: "Latino", foto: true },
     ],
   },
   {
@@ -254,16 +145,7 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:Klebber_Toledo_se_re%C3%BAne_com_o_vice-presidente_Michel_Temer_(03)_(cropped).jpg",
         },
       },
-      {
-        slug: "malvino-salvador",
-        nome: "Malvino Salvador",
-        credito: {
-          autor: "Giovanna Faustini",
-          licenca: "CC BY 2.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/2.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Malvino_Salvador,_2011.jpg",
-        },
-      },
+      { slug: "malvino-salvador", nome: "Malvino Salvador", foto: true },
       {
         slug: "sidney-sampaio",
         nome: "Sidney Sampaio",
@@ -280,46 +162,10 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
   {
     id: "humoristas",
     artistas: [
-      {
-        slug: "paulo-gustavo",
-        nome: "Paulo Gustavo",
-        credito: {
-          autor: "Humor Multishow",
-          licenca: "CC BY 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Paulo_Gustavo_em_novembro_de_2019_no_Humor_Multishow_(cropped).png",
-        },
-      },
-      {
-        slug: "whindersson-nunes",
-        nome: "Whindersson Nunes",
-        credito: {
-          autor: "Teca Lamboglia",
-          licenca: "CC BY-SA 2.0",
-          licencaUrl: "https://creativecommons.org/licenses/by-sa/2.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Whindersson_Nunes_Tom_Brasil_2016_(27977124542)_(cropped).jpg",
-        },
-      },
-      {
-        slug: "fabio-porchat",
-        nome: "Fábio Porchat",
-        credito: {
-          autor: "Kayo Magalhães / Câmara dos Deputados",
-          licenca: "CC BY 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:F%C3%A1bio_Porchat_-_Pr%C3%AAmio_Paulo_Gustavo_(cropped_2).jpg",
-        },
-      },
-      {
-        slug: "tiririca",
-        nome: "Tiririca",
-        credito: {
-          autor: "Fabio Rodrigues Pozzebom/ABr",
-          licenca: "CC BY 2.5 br",
-          licencaUrl: "https://creativecommons.org/licenses/by/2.5/br/deed.en",
-          fonte: "https://commons.wikimedia.org/wiki/File:Tiririca_na_camara.jpg",
-        },
-      },
+      { slug: "paulo-gustavo", nome: "Paulo Gustavo", foto: true },
+      { slug: "whindersson-nunes", nome: "Whindersson Nunes", foto: true },
+      { slug: "fabio-porchat", nome: "Fábio Porchat", foto: true },
+      { slug: "tiririca", nome: "Tiririca", foto: true },
       {
         slug: "tirullipa",
         nome: "Tirullipa",
@@ -350,16 +196,7 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:Felipe_Neto_at_the_Lady_Night_in_2022_(01).png",
         },
       },
-      {
-        slug: "eduardo-sterblitch",
-        nome: "Eduardo Sterblitch",
-        credito: {
-          autor: "Humor Multishow",
-          licenca: "CC BY 3.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/3.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Eduardo_Sterblitch.png",
-        },
-      },
+      { slug: "eduardo-sterblitch", nome: "Eduardo Sterblitch", foto: true },
       {
         slug: "oscar-filho",
         nome: "Oscar Filho",
@@ -370,16 +207,8 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:Oscar_Filho_2019.jpg",
         },
       },
-      {
-        slug: "mauricio-meirelles",
-        nome: "Maurício Meirelles",
-        credito: {
-          autor: "Multishow",
-          licenca: "CC BY 4.0",
-          licencaUrl: "https://creativecommons.org/licenses/by/4.0",
-          fonte: "https://commons.wikimedia.org/wiki/File:Mauricio_Meirelles_-_Aberto_ao_P%C3%BAblico.png",
-        },
-      },
+      { slug: "mauricio-meirelles", nome: "Maurício Meirelles", foto: true },
+      { slug: "rafinha-bastos", nome: "Rafinha Bastos", foto: true },
       {
         slug: "fernanda-souza",
         nome: "Fernanda Souza",
@@ -402,7 +231,7 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
       { slug: "thiago-ventura", nome: "Thiago Ventura", foto: true },
       { slug: "rodrigo-marques", nome: "Rodrigo Marques", foto: true },
       { slug: "nando-viana", nome: "Nando Viana", foto: true },
-      { slug: "4-amigos", nome: "4 Amigos", foto: true },
+      { slug: "4-amigos", larga: true, nome: "4 Amigos", foto: true },
     ],
   },
   {
@@ -410,6 +239,7 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
     artistas: [
       {
         slug: "lucia-helena-galvao",
+        larga: true,
         nome: "Lúcia Helena Galvão",
         credito: {
           autor: "Agência Senado",
@@ -418,7 +248,7 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:Sess%C3%A3o_Especial_-_65_anos_da_Nova_Acr%C3%B3pole_(52219188350)_(cropped).jpg",
         },
       },
-      { slug: "murilo-gun", nome: "Murilo Gun", foto: true },
+      { slug: "murilo-gun", larga: true, nome: "Murilo Gun", foto: true },
     ],
   },
 ];
