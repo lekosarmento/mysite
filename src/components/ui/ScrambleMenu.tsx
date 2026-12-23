@@ -13,7 +13,7 @@ const PANEL_EASE = [0.76, 0, 0.24, 1] as const;
 
 type Item = { idx: string; key: string; href: string; index: number };
 
-// As 12 cenas, na ordem de SCENES (fonte única). A cena início tem id="inicio"
+// As cenas, na ordem de SCENES (fonte única). A cena início tem id="inicio"
 // (é a primeira/topo do deck), então #inicio já leva ao topo — sem #top órfão.
 const ITEMS: Item[] = SCENES.map((s, i) => ({
   idx: String(i + 1).padStart(2, "0"),
@@ -85,7 +85,6 @@ function ScrambleLink({ item, index, open, seq, reduce, label, onNavigate }: Scr
       href={item.href}
       data-hover="true"
       onClick={(e) => onNavigate(item, e)}
-      onMouseEnter={run}
       className="group flex items-baseline gap-3.5 py-1.5"
     >
       <span className="font-mono text-[11px] font-normal text-accent-cyan">{item.idx}</span>

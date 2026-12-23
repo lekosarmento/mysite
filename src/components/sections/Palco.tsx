@@ -14,7 +14,7 @@ function Retrato({ artista }: { artista: Artista }) {
   return (
     <li className={`palco-item${artista.larga ? " palco-larga" : ""}`}>
       <div className="palco-foto">
-        {artista.credito ? (
+        {artista.credito || artista.foto ? (
           <Image
             src={`/images/artistas/${artista.slug}.webp`}
             alt=""
@@ -34,7 +34,7 @@ function Retrato({ artista }: { artista: Artista }) {
 /** Cena Palco: artistas e palestrantes que o Leko já trouxe, por categoria. */
 export function Palco() {
   const { t } = useLanguage();
-  const comFoto = PALCO.flatMap((g) => g.artistas).filter((a) => a.credito);
+  const comCredito = PALCO.flatMap((g) => g.artistas).filter((a) => a.credito);
 
   return (
     <>
@@ -61,7 +61,7 @@ export function Palco() {
       <details className="palco-creditos rv">
         <summary>{t("palco.credits")}</summary>
         <p>
-          {comFoto.map((a) => (
+          {comCredito.map((a) => (
             <span key={a.slug}>
               {a.nome}:{" "}
               <a href={a.credito!.fonte} target="_blank" rel="noopener noreferrer">{a.credito!.autor}</a>

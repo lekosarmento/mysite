@@ -23,7 +23,8 @@
     "stack": "Stack",
     "foot": "João Pessoa, BR · Worldwide",
     "resultados": "Results",
-    "palco": "Stage"
+    "palco": "Stage",
+    "casas": "Venues"
   },
   "nav": {
     "sobre": "About",
@@ -398,7 +399,7 @@
       },
       {
         "title": "BA in Advertising and Marketing",
-        "institution": "UNESP",
+        "institution": "UNIESP",
         "status": "2013"
       }
     ],
@@ -470,7 +471,8 @@
         "stack": "My everyday tools: Claude, OpenAI, Gemini, n8n, Supabase, Next.js, and the AI creative arsenal. By the way, I'm built with one of them myself.",
         "contato": "And that's it! If anything here made sense for your business, this is the way. Or better: want to talk to me right now? Ask me anything.",
         "resultados": "Numbers with a name attached: 43,720 votes in João Gonçalves' campaign, a brand from 0 to 50 thousand followers and over a thousand events.",
-        "palco": "I'll start with the stage: these are some of the names I've brought, from Alok and Luan Santana to Paulo Gustavo and professor Lúcia Helena Galvão."
+        "palco": "I'll start with the stage: these are some of the names I've brought, from Alok and Luan Santana to Paulo Gustavo and professor Lúcia Helena Galvão.",
+        "casas": "These are the venues I helped grow from the inside: Skybar, with over a thousand events, and Goa Shantti, from 0 to 50 thousand followers."
       }
     },
     "chat": {
@@ -513,7 +515,7 @@
       {
         "value": "43,720",
         "label": "votes at the ballot box",
-        "context": "João Gonçalves' 2026 campaign, the highest tally in the state deputy's history"
+        "context": "João Gonçalves' 2026 campaign, his highest tally in 10 terms: 7 as state deputy and 3 as city councilor"
       },
       {
         "value": "42k → 57k",
@@ -534,6 +536,32 @@
         "value": "100+",
         "label": "people in the operation",
         "context": "staff, suppliers, artists and production"
+      }
+    ]
+  },
+  "casas": {
+    "label": "Venues",
+    "heading": "The venues I helped grow",
+    "lead": "This wasn't agency work. I was on the inside, accountable for brand, calendar and results.",
+    "credit": "Goa Shantti photo: Alécio Barrêto.",
+    "items": [
+      {
+        "name": "Skybar",
+        "image": "/images/casas/skybar.webp",
+        "period": "2020–2025",
+        "role": "Managing partner, marketing and events",
+        "desc": "Three integrated venues in João Pessoa: Skybar, Skylounge and Skyrestô, with their own programming, themed events and brand activations.",
+        "value": "1,000+",
+        "label": "events in five years"
+      },
+      {
+        "name": "Goa Shantti",
+        "image": "/images/casas/goa-shantti.webp",
+        "period": "2024–2026",
+        "role": "Head of Marketing and Events",
+        "desc": "Restaurant and beach club on Bessa beach. Positioning, events calendar, influencers and digital presence.",
+        "value": "0 → 50k",
+        "label": "followers with no paid media"
       }
     ]
   }

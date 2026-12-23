@@ -3,7 +3,6 @@ import { MobileCTA } from "@/components/ui/MobileCTA";
 import { PageShell } from "@/components/ui/PageShell";
 import { Deck } from "@/components/deck/Deck";
 import { AgentHost } from "@/components/agent/AgentHost";
-import { SpotlightGlow } from "@/components/agent/SpotlightGlow";
 
 export default function Home() {
   return (
@@ -12,7 +11,6 @@ export default function Home() {
       <PageShell>
         <Deck />
       </PageShell>
-      <SpotlightGlow />
       <MobileCTA />
       <AgentHost />
     </main>

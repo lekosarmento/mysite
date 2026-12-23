@@ -35,21 +35,34 @@ export function ProductLoop({ video, image, alt, vazio }: ProductLoopProps) {
     const quieto = window.matchMedia("(prefers-reduced-motion: reduce)");
     if (quieto.matches) return;
 
+    // As cenas são sticky: a de portfólio continua "no viewport" mesmo coberta
+    // pelas seguintes. Sem olhar a cobertura, os vídeos tocavam escondidos.
+    const cena = el.closest(".scene");
+    let noViewport = false;
+    const atualizar = () => {
+      if (noViewport && !cena?.classList.contains("coberta")) {
+        // play() rejeita se o navegador bloquear autoplay; sem o catch isso
+        // vira "unhandled rejection" no console do visitante
+        void el.play().catch(() => {});
+      } else {
+        el.pause();
+      }
+    };
+
     const obs = new IntersectionObserver(
       ([entrada]) => {
-        if (entrada.isIntersecting) {
-          // play() rejeita se o navegador bloquear autoplay; sem o catch isso
-          // vira "unhandled rejection" no console do visitante
-          void el.play().catch(() => {});
-        } else {
-          el.pause();
-        }
+        noViewport = entrada.isIntersecting;
+        atualizar();
       },
       { threshold: 0.25 },
     );
 
     obs.observe(el);
-    return () => obs.disconnect();
+    cena?.addEventListener("cena:cobertura", atualizar);
+    return () => {
+      obs.disconnect();
+      cena?.removeEventListener("cena:cobertura", atualizar);
+    };
   }, []);
 
   if (video) {

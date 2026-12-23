@@ -11,7 +11,9 @@ export interface Artista {
   nome: string;
   /** ocupa duas colunas (foto horizontal) e fecha a grade de músicos */
   larga?: boolean;
-  /** ausente = ainda sem foto liberada: o card mostra as iniciais */
+  /** foto enviada pelo Leko, sem licença CC a creditar */
+  foto?: boolean;
+  /** sem `credito` nem `foto`, o card mostra as iniciais */
   credito?: Credito;
 }
 
@@ -160,7 +162,7 @@ export const PALCO: { id: "musicos" | "humoristas" | "palestrantes"; artistas: A
           fonte: "https://commons.wikimedia.org/wiki/File:Sess%C3%A3o_Especial_-_65_anos_da_Nova_Acr%C3%B3pole_(52219188350)_(cropped).jpg",
         },
       },
-      { slug: "murilo-gun", nome: "Murilo Gun" },
+      { slug: "murilo-gun", nome: "Murilo Gun", foto: true },
     ],
   },
 ];

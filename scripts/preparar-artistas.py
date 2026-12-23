@@ -1,7 +1,7 @@
 """Recorta e trata na paleta os retratos da cena Palco.
 
 Uso: python scripts/preparar-artistas.py <pasta com slug.img>
-Os originais vêm do Wikimedia Commons; autor, licença e link de cada um estão em
+Os originais vêm do Wikimedia Commons (menos murilo-gun, enviado pelo Leko); autor, licença e link de cada um estão em
 src/components/sections/palco-dados.ts. Foto nova: acrescente em CORTES e lá.
 """
 import sys
@@ -16,6 +16,7 @@ CORTES = {
     "toni-garrido": (480, 60, 1400), "silva": (1250, 330, 1700), "latino": (5, 0, 417),
     "paulo-gustavo": (0, 0, 535), "whindersson-nunes": (302, 40, 1300),
     "mauricio-meirelles": (40, 0, 400), "lucia-helena-galvao": (330, 39, 1200),
+    "murilo-gun": (50, 0, 720),
 }
 LARGA = {"alok"}  # ocupa duas colunas na grade
 MAX = {False: 900, True: 1500}  # nunca amplia: foto pequena sai no tamanho dela

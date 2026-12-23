@@ -23,7 +23,8 @@
     "stack": "Stack",
     "foot": "João Pessoa, BR · Atendimento global",
     "resultados": "Resultados",
-    "palco": "Palco"
+    "palco": "Palco",
+    "casas": "Casas"
   },
   "nav": {
     "sobre": "Sobre",
@@ -398,7 +399,7 @@
       },
       {
         "title": "Bacharelado em Publicidade e Propaganda",
-        "institution": "UNESP",
+        "institution": "UNIESP",
         "status": "2013"
       }
     ],
@@ -470,7 +471,8 @@
         "stack": "Minhas ferramentas de todo dia: Claude, OpenAI, Gemini, n8n, Supabase, Next.js e o arsenal criativo com IA. Aliás, eu mesmo sou feito com uma delas.",
         "contato": "E é isso! Se algo aqui fez sentido pro seu negócio, o caminho é esse. Ou melhor: quer conversar comigo agora mesmo? Pode perguntar o que quiser.",
         "resultados": "Número com nome e sobrenome: 43.720 votos na campanha de João Gonçalves, uma marca de 0 a 50 mil seguidores e mais de mil eventos.",
-        "palco": "Começo pelo palco: esses são alguns dos nomes que eu já levei, de Alok e Luan Santana a Paulo Gustavo e a professora Lúcia Helena Galvão."
+        "palco": "Começo pelo palco: esses são alguns dos nomes que eu já levei, de Alok e Luan Santana a Paulo Gustavo e a professora Lúcia Helena Galvão.",
+        "casas": "Essas são as casas que eu ajudei a crescer por dentro: o Skybar, com mais de mil eventos, e o Goa Shantti, de 0 a 50 mil seguidores."
       }
     },
     "chat": {
@@ -513,7 +515,7 @@
       {
         "value": "43.720",
         "label": "votos na urna",
-        "context": "Campanha 2026 de João Gonçalves, a maior votação da história do deputado"
+        "context": "Campanha 2026 de João Gonçalves, a maior votação dele em 10 mandatos: 7 de deputado estadual e 3 de vereador"
       },
       {
         "value": "42 → 57 mil",
@@ -534,6 +536,32 @@
         "value": "100+",
         "label": "pessoas na operação",
         "context": "equipe, fornecedores, artistas e produção"
+      }
+    ]
+  },
+  "casas": {
+    "label": "Casas",
+    "heading": "As casas que eu fiz crescer",
+    "lead": "Aqui não foi trabalho de agência. Eu estava dentro, respondendo por marca, agenda e resultado.",
+    "credit": "Foto do Goa Shantti: Alécio Barrêto.",
+    "items": [
+      {
+        "name": "Skybar",
+        "image": "/images/casas/skybar.webp",
+        "period": "2020–2025",
+        "role": "Sócio gestor de marketing e eventos",
+        "desc": "Três casas integradas em João Pessoa: Skybar, Skylounge e Skyrestô, com programação própria, eventos temáticos e ativações de marca.",
+        "value": "1.000+",
+        "label": "eventos em cinco anos"
+      },
+      {
+        "name": "Goa Shantti",
+        "image": "/images/casas/goa-shantti.webp",
+        "period": "2024–2026",
+        "role": "Head de Marketing e Eventos",
+        "desc": "Restaurante e beach club na praia do Bessa. Posicionamento, calendário de eventos, influenciadores e presença digital.",
+        "value": "0 → 50 mil",
+        "label": "seguidores sem mídia paga"
       }
     ]
   }

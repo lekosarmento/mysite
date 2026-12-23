@@ -79,6 +79,14 @@ export function useDeck(deckRef: React.RefObject<HTMLElement | null>, count: num
           let cov = 1 - next.top / vh;
           cov = Math.max(0, Math.min(1, cov));
           scenes[i].style.setProperty("--cov", String(cov));
+          // camada própria na placa de vídeo só enquanto a cena se move; antes
+          // todas ficavam promovidas e empilhadas ao chegar no contato
+          scenes[i].classList.toggle("movendo", cov > 0 && cov < 1);
+          const coberta = cov === 1;
+          if (scenes[i].classList.contains("coberta") !== coberta) {
+            scenes[i].classList.toggle("coberta", coberta);
+            scenes[i].dispatchEvent(new Event("cena:cobertura"));
+          }
         }
         if (r.top <= vh * 0.85) scenes[i].classList.add("in"); // reveal ao entrar
         if (r.top <= vh * 0.45) active = scenes[i]; // ativo = topo cruzou ~45%

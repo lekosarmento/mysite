@@ -7,8 +7,8 @@ import { useLanguage } from "@/lib/LanguageContext";
 
 /**
  * Trilho de capítulos fixo à direita (desktop). Um item por cena; o item da
- * cena ativa (activeId, vindo do useDeck) fica em terracota. Usa mix-blend-mode
- * difference para se manter legível sobre cenas de qualquer cor. Oculto < 820px.
+ * cena ativa (activeId, vindo do useDeck) fica em terracota. A cor segue o
+ * tema da cena ativa (sem mix-blend, que obrigava a recompor a página toda). Oculto < 820px.
  */
 export function ChapterSpine({ activeId }: { activeId: string | null }) {
   const { t } = useLanguage();
@@ -22,8 +22,12 @@ export function ChapterSpine({ activeId }: { activeId: string | null }) {
     window.scrollTo({ top: sceneScrollTop(index), behavior: reduce ? "auto" : "smooth" });
   };
 
+  // a capa é clara, mas o trilho fica sobre a foto escura
+  const ativa = SCENES.find((s) => s.id === activeId);
+  const claro = !!ativa && ativa.id !== "inicio" && ativa.theme !== "ink" && ativa.theme !== "terra";
+
   return (
-    <nav className="spine" aria-label="Capítulos">
+    <nav className={`spine${claro ? " spine-claro" : ""}${ativa?.theme === "terra" ? " spine-terra" : ""}`} aria-label="Capítulos">
       {SCENES.map((s, i) => (
         <a
           key={s.id}

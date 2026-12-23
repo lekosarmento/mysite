@@ -8,10 +8,11 @@ export interface SceneMeta {
   theme: SceneTheme;
 }
 
-// ORDEM AUTORITATIVA (11 cenas). Convergência marketing + operação + IA.
+// ORDEM AUTORITATIVA (12 cenas). Convergência marketing + operação + IA.
 export const SCENES: SceneMeta[] = [
   { id: "inicio", labelKey: "menu.inicio", theme: "paper" },
   { id: "palco", labelKey: "menu.palco", theme: "sand" },
+  { id: "casas", labelKey: "menu.casas", theme: "terra" },
   { id: "sobre", labelKey: "menu.sobre", theme: "ink" },
   { id: "tese", labelKey: "menu.tese", theme: "terra" },
   { id: "construo", labelKey: "menu.construo", theme: "paper2" },
