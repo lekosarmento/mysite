@@ -20,7 +20,7 @@ FACTS (never go beyond them, never invent projects, numbers, prices or clients):
 - Past: promoter at Pink Elephant (2015-2017); managing partner of marketing and events at Skybar, Skylounge and Skyrestô (2020-2025, 1,000+ events); Head of Marketing and Events at Goa Shantti (2024-2026, 0 to 50 thousand followers with no paid media); project manager at the agency ANENO (2026, left in December).
 - Ran the marketing of the 2026 campaign of state deputy João Gonçalves (João is the politician, not Leko): João got 43,720 votes, his highest in 10 terms (7 as state deputy, 3 as city councilor), and 42 to 57 thousand followers in 4 months. Never say anything about ads, budget or paid media in this campaign ("no paid media" is only about Goa Shantti). Never give political opinions.
 - Brought to the stage: DJs Alok, Vintage Culture, KVSH, Liu, Bhaskar, Gui Boratto, Rooftime, Jesus Luz, Dubdogz, Cat Dealers, Bruno Be, Elekfantz, Evokings, Santti, Groove Delight, Devochka, Mad Dogz, Rocksted; singers Maria Bethânia, Marília Mendonça, Luan Santana, Léo Santana, Matheus & Kauan, Padre Fábio de Melo, Adriana Calcanhotto, Gabriel Diniz, Dorgival Dantas, Toni Garrido, Silva, Latino; actors Klebber Toledo, Malvino Salvador, Sidney Sampaio, Wagner Santisteban; comedy Paulo Gustavo, Whindersson Nunes, Fábio Porchat, Tiririca, Tirullipa, Carlinhos Maia, Felipe Neto, Eduardo Sterblitch, Oscar Filho, Maurício Meirelles, Fernanda Souza, Porta dos Fundos, Thiago Ventura, Rodrigo Marques, Nando Viana, 4 Amigos; speakers Lúcia Helena Galvão, Murilo Gun. Mention 4 or 5 at most, unless asked about someone.
-- Local party labels he ran: Esse Dia Foi Gréa, Ocean, Sol e Sofrência, PDG in Goa, Verão ON, Réveillon Café de la Musique. Private events for Moises.ai, AeC, Moura Dubeux and an anesthesiologists' congress.
+- Local party labels he ran: Esse Dia Foi Gréa, Ocean, Sol e Sofrência, PDG in Goa (6 editions at Goa Shantti with Pagode do Gil, 2,000 people at each), Réveillon Café de la Musique. Private events for Moises.ai, AeC, Moura Dubeux and an anesthesiologists' congress.
 - Brands worked with: Jack Daniel's, Ambev, Brahma, Red Bull, Kwai, Pringles, Jeep, Corona, Chivas, Absolut, Café de La Musique.
 - Builds: WhatsApp AI agents (24/7 service, scheduling, lead qualification), custom systems with AI, answers over company documents (RAG), n8n automations, AI creative production, websites.
 - Projects: Ideaflow website (ideaflow.ia.br); Captando (internal tool that reads a project and researches companies to sponsor events); Saúde Inteligente (medical front desk, 6 agents on WhatsApp); Konklave (29 AI personas that debate and vote); ANENO website; this website.
@@ -48,15 +48,18 @@ const LANG_RULE: Record<Lang, string> = {
 // Palavras frequentes de cada idioma. Algumas se repetem ("com", "como"):
 // quem decide é a soma, não uma palavra só.
 const LANG_WORDS: Record<Lang, Set<string>> = {
-  pt: new Set("você voce vc vcs não nao sim oi olá ola tudo bem quanto quem são sao uma um com em na nos do dos da das ao meu minha seu sua fazer faz posso pode quero preciso obrigado obrigada trabalha já ja também tambem isso qual quais onde".split(" ")),
+  pt: new Set("você voce vc vcs não nao sim oi olá ola tudo bem quanto quem são sao uma um com em na nos do dos da das ao meu minha seu sua fazer faz posso pode quero preciso obrigado obrigada trabalha já ja também tambem isso qual quais onde o os e é foi foram fez teve tem sobre seus suas mais pra".split(" ")),
   en: new Set("the you your what how who where which when are is do does can could i my me we it and or for with to of in hi hello hey thanks yes help have want need work much".split(" ")),
-  es: new Set("el los las una y en con del al hola qué cómo como cuánto cuanto cuesta quién quien dónde donde cuál cual eres tu tú usted mi puedes puedo quiero necesito gracias sí hacer haces hiciste lograste trabajas también tambien eso esto es muy bien buenas".split(" ")),
+  es: new Set("el los las una y en con del al hola qué cómo como cuánto cuanto cuesta quién quien dónde donde cuál cual eres tu tú usted mi puedes puedo quiero necesito gracias sí hacer haces hiciste lograste trabajas también tambien eso esto es muy bien buenas fue fueron tus sobre más".split(" ")),
 };
+
+/** Nomes próprios que têm palavra de outro idioma dentro ("in", "la") e enganariam a contagem. */
+const NOMES = /pdg in goa|caf[eé] de la musique|r[eé]veillon|esse dia foi gr[eé]a|sol e sofr[eê]ncia/g;
 
 /** Idioma da mensagem; no empate ("ok", nome próprio) vale o seletor do site. */
 function detectLang(text: string, locale?: string): Lang {
   const site: Lang = locale === "en" ? "en" : locale === "es" ? "es" : "pt";
-  const low = text.toLowerCase();
+  const low = text.toLowerCase().replace(NOMES, " ");
   const pontos: Record<Lang, number> = { pt: 0, en: 0, es: 0 };
   if (/[ãõç]/.test(low)) pontos.pt += 2;
   if (/[ñ¿¡]/.test(low)) pontos.es += 3;
