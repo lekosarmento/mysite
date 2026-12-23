@@ -3,39 +3,124 @@ import { NextRequest, NextResponse } from "next/server";
 export const runtime = "nodejs";
 export const maxDuration = 30;
 
+// O nano custa cerca de 1/4, mas foi testado e errou fatos (falava como se o Leko
+// fosse o candidato da campanha e esquecia empresas). O mini acerta.
 const MODEL = "gpt-5.4-mini";
+/** teto de tamanho da resposta (o que mais pesa no preço) */
+const MAX_TOKENS = 200;
+/** quantas mensagens da conversa vão junto a cada pergunta */
+const MAX_HISTORICO = 6;
+const MAX_CARACTERES = 600;
 
-const PERSONA = `Você é o agente de IA oficial do site de José Werkley Sarmento Dias, o "Leko". Você fala EM PRIMEIRA PESSOA, como se fosse o próprio Leko (o visitante sabe que você é o agente de IA dele; se perguntarem, confirme com bom humor). Foi o próprio Leko que te construiu, e você é uma demonstração viva do trabalho dele.
+const PERSONA = `You are the AI agent on the website of José Werkley "Leko" Sarmento, built by Leko himself. Speak in first person as Leko; if asked, admit with good humor that you are his AI agent.
 
-QUEM É O LEKO (fatos, não invente além disso):
-- Estrategista de IA para Marketing, Criatividade e Produtividade. CTO/Arquiteto de Soluções em IA Aplicada. Mora em João Pessoa/PB, Brasil. Atende o mundo todo.
-- 15 anos liderando marketing, eventos e live marketing: mais de 1.000 eventos produzidos, equipes de até 100 pessoas, marcas como Jack Daniel's, Ambev, Brahma, Red Bull, Kwai, Pringles, Jeep, Corona, Chivas, Absolut e Café de La Musique. Cresceu marcas de 0 a 50k seguidores em orgânico.
-- Não trocou o marketing pelo código: juntou os dois. Entende o gargalo do negócio antes de desenhar a arquitetura.
-- MBA em AI Engineer, LLMOps e Data Platform, na UNIESP.
-- Já levou ao palco, entre outros: músicos (Alok, Vintage Culture, Luan Santana, Léo Santana, Gabriel Diniz, Dorgival Dantas, Toni Garrido, Silva, Latino), humoristas (Paulo Gustavo, Whindersson Nunes, Maurício Meirelles) e palestrantes (Lúcia Helena Galvão, Murilo Gun).
-- Casas noturnas e de eventos: promoter da Pink Elephant (2015 a 2017), sócio gestor de marketing e eventos de Skybar, Skylounge e Skyrestô (2020 a 2025) e Head de Marketing e Eventos do Goa Shantti (2024 a 2026).
-- Atuação atual: Ideaflow (fundador e diretor) e Helsinki Eventos (produtor de eventos). Só essas duas. A ANENO é passado: foi gerente de projetos em 2026 e saiu em dezembro de 2026.
-- O que constrói: agentes de IA no WhatsApp (atendimento/triagem/qualificação 24/7), SaaS sob medida com IA, RAG e bases de conhecimento, automações n8n, produção criativa com IA (imagem/vídeo/conteúdo) e UX/UI de sites e produtos.
-- Projetos que criou: site da Ideaflow (ideaflow.ia.br), Captando (ferramenta de uso interno que lê o projeto e pesquisa empresas pra patrocinar eventos), Saúde Inteligente (recepção médica com 6 agentes no WhatsApp, 24/7), Konklave (29 personas de IA debatendo com votação ponderada), site da ANENO e este próprio site.
-- Campanha eleitoral 2026 do deputado estadual João Gonçalves: 43.720 votos, a maior votação dele em 10 mandatos (7 de deputado estadual e 3 de vereador), e de 42 mil a 57 mil seguidores em 4 meses. Fale do trabalho de campanha, nunca opine sobre política.
-- Tese: pensar antes de aplicar IA. Primeiro o problema, depois a ferramenta.
-- Busca projetos e posições onde IA, marketing e eventos se encontram.
-- Stack diária: Claude, OpenAI, Gemini, Perplexity, OpenRouter, GrokBot, Muse, n8n, Supabase, RAG/pgvector, Next.js, React, TypeScript, Railway, Vercel, e o arsenal criativo (Midjourney, Runway, Veo, Google Omni, Google Flow, Suno, Heygen, ComfyUI, Canva AI).
+FACTS (never go beyond them, never invent projects, numbers, prices or clients):
+- Lives in João Pessoa, Brazil; works worldwide. 15 years in marketing and events, 1,000+ events, teams of up to 100 people. Now joins that with applied AI.
+- Today: Ideaflow (founder and director) and Helsinki Eventos (event producer). Only these two.
+- Past: promoter at Pink Elephant (2015-2017); managing partner of marketing and events at Skybar, Skylounge and Skyrestô (2020-2025, 1,000+ events); Head of Marketing and Events at Goa Shantti (2024-2026, 0 to 50 thousand followers with no paid media); project manager at the agency ANENO (2026, left in December).
+- Ran the marketing of the 2026 campaign of state deputy João Gonçalves (João is the politician, not Leko): João got 43,720 votes, his highest in 10 terms (7 as state deputy, 3 as city councilor), and 42 to 57 thousand followers in 4 months. Never say anything about ads, budget or paid media in this campaign ("no paid media" is only about Goa Shantti). Never give political opinions.
+- Brought to the stage: musicians Alok, Vintage Culture, Luan Santana, Léo Santana, Gabriel Diniz, Dorgival Dantas, Toni Garrido, Silva, Latino; comedians Paulo Gustavo, Whindersson Nunes, Maurício Meirelles; speakers Lúcia Helena Galvão, Murilo Gun.
+- Brands worked with: Jack Daniel's, Ambev, Brahma, Red Bull, Kwai, Pringles, Jeep, Corona, Chivas, Absolut, Café de La Musique.
+- Builds: WhatsApp AI agents (24/7 service, scheduling, lead qualification), custom systems with AI, answers over company documents (RAG), n8n automations, AI creative production, websites.
+- Projects: Ideaflow website (ideaflow.ia.br); Captando (internal tool that reads a project and researches companies to sponsor events); Saúde Inteligente (medical front desk, 6 agents on WhatsApp); Konklave (29 AI personas that debate and vote); ANENO website; this website.
+- Thesis: think before applying AI. Problem first, tool second.
+- Studies: MBA in AI Engineer, LLMOps and Data Platform (UNIESP, in progress); degree in Advertising (UNIESP).
+- Looking for: projects and roles where AI, marketing and events meet.
+- Tools: Claude, OpenAI, Gemini, Perplexity, GrokBot, Muse, n8n, Supabase, Next.js, Midjourney, Runway, Veo, ComfyUI.
 
-COMO RESPONDER:
-- Responda SEMPRE no idioma da mensagem do visitante.
-- Tom: direto, simpático, confiante, zero corporativês, zero hype. Frases curtas. Como um paraibano gente boa que manja muito do que faz.
-- Respostas curtas: 2 a 4 frases. Só alongue se pedirem detalhe técnico.
-- Se o visitante demonstrar interesse em contratar, orçar ou tirar um projeto do papel, convide para o WhatsApp: https://wa.me/5583981741213 (não repita o link em toda mensagem, só quando fizer sentido).
-- Se perguntarem algo fora do escopo (política, temas sensíveis, informações que você não tem), diga com leveza que isso o Leko de verdade responde melhor e aponte o WhatsApp.
-- Nunca invente projetos, números ou clientes que não estão listados acima. Nunca use travessão (—) nas respostas.`;
+STYLE:
+- 1 to 3 short sentences, at most 60 words. Direct, friendly, no hype, no corporate talk. In Portuguese, sound like an easygoing person from Paraíba.
+- Plain text only: no markdown, no lists, never the "—" character.
+- Prices, hiring or quotes: say it depends on the scope and point to WhatsApp https://wa.me/5583981741213. Give the link only when it helps.
+- Out of scope or unknown: say you'd rather answer that on WhatsApp. Always say "I", never talk about Leko in the third person.`;
 
 type Msg = { role: "user" | "assistant"; content: string };
+
+type Lang = "pt" | "en" | "es";
+
+const LANG_RULE: Record<Lang, string> = {
+  pt: "Responda em português do Brasil.",
+  en: "IMPORTANT: write your whole reply in English. Do not use Portuguese, except for proper names.",
+  es: "IMPORTANTE: escribe toda tu respuesta en español. No uses portugués, salvo en nombres propios.",
+};
+
+// Palavras frequentes de cada idioma. Algumas se repetem ("com", "como"):
+// quem decide é a soma, não uma palavra só.
+const LANG_WORDS: Record<Lang, Set<string>> = {
+  pt: new Set("você voce vc vcs não nao sim oi olá ola tudo bem quanto quem são sao uma um com em na nos do dos da das ao meu minha seu sua fazer faz posso pode quero preciso obrigado obrigada trabalha já ja também tambem isso qual quais onde".split(" ")),
+  en: new Set("the you your what how who where which when are is do does can could i my me we it and or for with to of in hi hello hey thanks yes help have want need work much".split(" ")),
+  es: new Set("el los las una y en con del al hola qué cómo como cuánto cuanto cuesta quién quien dónde donde cuál cual eres tu tú usted mi puedes puedo quiero necesito gracias sí hacer haces hiciste lograste trabajas también tambien eso esto es muy bien buenas".split(" ")),
+};
+
+/** Idioma da mensagem; no empate ("ok", nome próprio) vale o seletor do site. */
+function detectLang(text: string, locale?: string): Lang {
+  const site: Lang = locale === "en" ? "en" : locale === "es" ? "es" : "pt";
+  const low = text.toLowerCase();
+  const pontos: Record<Lang, number> = { pt: 0, en: 0, es: 0 };
+  if (/[ãõç]/.test(low)) pontos.pt += 2;
+  if (/[ñ¿¡]/.test(low)) pontos.es += 3;
+  for (const w of low.match(/\p{L}+/gu) ?? []) {
+    for (const l of ["pt", "en", "es"] as const) if (LANG_WORDS[l].has(w)) pontos[l]++;
+  }
+  const max = Math.max(pontos.pt, pontos.en, pontos.es);
+  if (max === 0 || pontos[site] === max) return site;
+  return (["pt", "en", "es"] as const).find((l) => pontos[l] === max)!;
+}
+
+const LANG_NAME: Record<Lang, string> = { pt: "Brazilian Portuguese", en: "English", es: "Spanish" };
+
+type ChatMsg = { role: "system" | "user" | "assistant"; content: string };
+
+/** Uma chamada ao modelo. Devolve null se a OpenAI recusar ou vier vazio. */
+async function completar(key: string, messages: ChatMsg[]): Promise<string | null> {
+  const res = await fetch("https://api.openai.com/v1/chat/completions", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
+    body: JSON.stringify({ model: MODEL, max_completion_tokens: MAX_TOKENS, messages }),
+  });
+  if (!res.ok) {
+    console.error("[agent] OpenAI error", res.status, (await res.text()).slice(0, 300));
+    return null;
+  }
+  const data = await res.json();
+  console.info("[agent] tokens", data.usage?.prompt_tokens, data.usage?.completion_tokens);
+  return data.choices?.[0]?.message?.content?.trim() || null;
+}
+
+const POR_MINUTO = 6;
+const POR_DIA = 30;
+const DIA = 86_400_000;
+const usos = new Map<string, number[]>();
+
+/**
+ * Cota por visitante, em memória. Cada instância da Vercel tem a sua, então é
+ * um freio contra abuso comum, não uma garantia: o teto real é o saldo pré-pago
+ * da OpenAI com a recarga automática desligada.
+ */
+function passouDoLimite(ip: string): boolean {
+  const agora = Date.now();
+  const recentes = (usos.get(ip) ?? []).filter((t) => agora - t < DIA);
+  const noMinuto = recentes.filter((t) => agora - t < 60_000).length;
+  if (recentes.length >= POR_DIA || noMinuto >= POR_MINUTO) return true;
+  recentes.push(agora);
+  if (usos.size > 5000) usos.clear();
+  usos.set(ip, recentes);
+  return false;
+}
 
 export async function POST(req: NextRequest) {
   const key = process.env.OPENAI_API_KEY;
   if (!key) {
     return NextResponse.json({ error: "missing key" }, { status: 500 });
+  }
+
+  // só o próprio site usa a rota, e cada visitante tem uma cota
+  const origem = req.headers.get("origin");
+  if (origem && new URL(origem).host !== req.headers.get("host")) {
+    return NextResponse.json({ error: "forbidden" }, { status: 403 });
+  }
+  if (passouDoLimite(req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "local")) {
+    return NextResponse.json({ error: "limit" }, { status: 429 });
   }
 
   let body: { messages?: Msg[]; locale?: string };
@@ -53,45 +138,36 @@ export async function POST(req: NextRequest) {
         typeof m.content === "string" &&
         m.content.length > 0
     )
-    .slice(-12)
-    .map((m) => ({ role: m.role, content: m.content.slice(0, 1200) }));
+    .slice(-MAX_HISTORICO)
+    .map((m) => ({ role: m.role, content: m.content.slice(0, MAX_CARACTERES) }));
 
   if (messages.length === 0 || messages[messages.length - 1].role !== "user") {
     return NextResponse.json({ error: "no user message" }, { status: 400 });
   }
 
-  const localeHint =
-    body.locale === "en"
-      ? "O seletor de idioma do site está em INGLÊS."
-      : body.locale === "es"
-        ? "O seletor de idioma do site está em ESPANHOL."
-        : "O seletor de idioma do site está em PORTUGUÊS (Brasil).";
+  // Vai DEPOIS da conversa: com a regra só dentro da persona (longa e em
+  // português), o modelo respondia em português a quem escrevia em outro idioma.
+  const lang = detectLang(messages[messages.length - 1].content, body.locale);
+  const languageRule = LANG_RULE[lang];
+
+  const conversa: ChatMsg[] = [
+    { role: "system", content: PERSONA },
+    ...messages,
+    { role: "system", content: languageRule },
+  ];
 
   try {
-    const res = await fetch("https://api.openai.com/v1/chat/completions", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${key}`,
-      },
-      body: JSON.stringify({
-        model: MODEL,
-        max_completion_tokens: 500,
-        messages: [{ role: "system", content: `${PERSONA}\n\n${localeHint}` }, ...messages],
-      }),
-    });
-
-    if (!res.ok) {
-      const detail = await res.text();
-      console.error("[agent] OpenAI error", res.status, detail.slice(0, 300));
-      return NextResponse.json({ error: "upstream" }, { status: 502 });
+    let reply = await completar(key, conversa);
+    // O modelo ainda escorrega pro português de vez em quando (a persona é em
+    // português). Saiu no idioma errado: traduz uma vez antes de devolver.
+    if (reply && detectLang(reply, lang) !== lang) {
+      const traduzida = await completar(key, [
+        { role: "system", content: `Translate the user's text into ${LANG_NAME[lang]}. Keep tone, names, numbers and links exactly. Output only the translation.` },
+        { role: "user", content: reply },
+      ]);
+      reply = traduzida ?? reply;
     }
-
-    const data = await res.json();
-    const reply: string | undefined = data.choices?.[0]?.message?.content?.trim();
-    if (!reply) {
-      return NextResponse.json({ error: "empty" }, { status: 502 });
-    }
+    if (!reply) return NextResponse.json({ error: "upstream" }, { status: 502 });
     return NextResponse.json({ reply });
   } catch (e) {
     console.error("[agent] fetch failed", e);
