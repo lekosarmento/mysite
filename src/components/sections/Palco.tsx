@@ -7,7 +7,7 @@ import { sceneNumber } from "@/components/deck/scenes";
 import { PALCO, type Artista } from "./palco-dados";
 
 function iniciais(nome: string) {
-  return nome.split(" ").map((p) => p[0]).join("");
+  return nome.split(" ").slice(0, 2).map((p) => p[0]).join("");
 }
 
 function Retrato({ artista }: { artista: Artista }) {
@@ -20,7 +20,7 @@ function Retrato({ artista }: { artista: Artista }) {
             alt=""
             fill
             quality={90}
-            sizes={artista.larga ? "(max-width: 820px) 90vw, 520px" : "(max-width: 820px) 45vw, 260px"}
+            sizes={artista.larga ? "(max-width: 820px) 60vw, 300px" : "(max-width: 820px) 30vw, 150px"}
           />
         ) : (
           <span aria-hidden>{iniciais(artista.nome)}</span>

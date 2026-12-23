@@ -24,7 +24,8 @@
     "foot": "João Pessoa, BR · Worldwide",
     "resultados": "Results",
     "palco": "Stage",
-    "casas": "Venues"
+    "casas": "Venues",
+    "eventos": "Events"
   },
   "nav": {
     "sobre": "About",
@@ -479,7 +480,8 @@
         "contato": "And that's it! If anything here made sense for your business, this is the way. Or better: want to talk to me right now? Ask me anything.",
         "resultados": "Numbers with a name attached: 43,720 votes in João Gonçalves' campaign, a brand from 0 to 50 thousand followers and over a thousand events.",
         "palco": "I'll start with the stage: these are some of the names I've brought, from Alok and Luan Santana to Paulo Gustavo and professor Lúcia Helena Galvão.",
-        "casas": "These are the venues I worked in from the inside: promoter at Pink Elephant, managing partner at Skybar, with over a thousand events, and Head of Marketing at Goa Shantti, from 0 to 50 thousand followers."
+        "casas": "These are the venues I worked in from the inside: promoter at Pink Elephant, managing partner at Skybar, with over a thousand events, and Head of Marketing at Goa Shantti, from 0 to 50 thousand followers.",
+        "eventos": "I also created and ran local party labels, like Esse Dia Foi Gréa and Ocean, plus private events for companies like Moises.ai, AeC and Moura Dubeux."
       }
     },
     "chat": {
@@ -497,12 +499,14 @@
   "palco": {
     "label": "Stage",
     "heading": "Who I've brought to the stage",
-    "lead": "Music, comedy and talks. Negotiate, produce and open the doors on time.",
-    "musicos": "Musicians",
+    "lead": "Music, comedy, theater and talks. Negotiate, produce and open the doors on time.",
+    "musicos": "Singers",
     "humoristas": "Comedians",
     "palestrantes": "Speakers",
     "credits": "Photo credits",
-    "adapted": "Photos adapted: cropped and color treated."
+    "adapted": "Photos adapted: cropped and color treated.",
+    "djs": "DJs and electronic music",
+    "atores": "Actors"
   },
   "resultados": {
     "label": "Results",
@@ -577,6 +581,44 @@
         "value": "0 → 50k",
         "label": "followers with no paid media"
       }
+    ]
+  },
+  "eventos": {
+    "label": "Events",
+    "heading": "Parties with a name of their own",
+    "lead": "Local party labels I ran and private events I produced for companies.",
+    "caption": "Esse Dia Foi Gréa, with a full house.",
+    "labelsTitle": "Local labels",
+    "privadosTitle": "Private events",
+    "labels": [
+      {
+        "name": "Esse Dia Foi Gréa",
+        "info": "2017 to 2019, 5,000 people at the biggest edition"
+      },
+      {
+        "name": "Ocean",
+        "info": "Debut on the 44th floor, with Gui Boratto"
+      },
+      {
+        "name": "Réveillon Café de la Musique",
+        "info": "At Goa Shantti"
+      },
+      {
+        "name": "Sol e Sofrência",
+        "info": "At Goa Shantti"
+      },
+      {
+        "name": "PDG in Goa"
+      },
+      {
+        "name": "Verão ON"
+      }
+    ],
+    "privados": [
+      "Moises.ai",
+      "AeC",
+      "Moura Dubeux",
+      "Anesthesiologists' congress"
     ]
   }
 }

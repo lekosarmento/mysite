@@ -24,7 +24,8 @@
     "foot": "João Pessoa, BR · Atendimento global",
     "resultados": "Resultados",
     "palco": "Palco",
-    "casas": "Casas"
+    "casas": "Casas",
+    "eventos": "Eventos"
   },
   "nav": {
     "sobre": "Sobre",
@@ -479,7 +480,8 @@
         "contato": "E é isso! Se algo aqui fez sentido pro seu negócio, o caminho é esse. Ou melhor: quer conversar comigo agora mesmo? Pode perguntar o que quiser.",
         "resultados": "Número com nome e sobrenome: 43.720 votos na campanha de João Gonçalves, uma marca de 0 a 50 mil seguidores e mais de mil eventos.",
         "palco": "Começo pelo palco: esses são alguns dos nomes que eu já levei, de Alok e Luan Santana a Paulo Gustavo e a professora Lúcia Helena Galvão.",
-        "casas": "Essas são as casas em que eu trabalhei por dentro: promoter na Pink Elephant, sócio gestor no Skybar, com mais de mil eventos, e Head de Marketing no Goa Shantti, de 0 a 50 mil seguidores."
+        "casas": "Essas são as casas em que eu trabalhei por dentro: promoter na Pink Elephant, sócio gestor no Skybar, com mais de mil eventos, e Head de Marketing no Goa Shantti, de 0 a 50 mil seguidores.",
+        "eventos": "Também criei e realizei labels daqui, como o Esse Dia Foi Gréa e o Ocean, e eventos privados pra empresas como Moises.ai, AeC e Moura Dubeux."
       }
     },
     "chat": {
@@ -497,12 +499,14 @@
   "palco": {
     "label": "Palco",
     "heading": "Quem eu já levei ao palco",
-    "lead": "Música, humor e palestra. Negociar, produzir e abrir a casa no horário.",
-    "musicos": "Músicos",
+    "lead": "Música, humor, teatro e palestra. Negociar, produzir e abrir a casa no horário.",
+    "musicos": "Cantores",
     "humoristas": "Humoristas",
-    "palestrantes": "Palestrantes",
+    "palestrantes": "Palestras",
     "credits": "Créditos das fotos",
-    "adapted": "Fotos adaptadas: recorte e tratamento de cor."
+    "adapted": "Fotos adaptadas: recorte e tratamento de cor.",
+    "djs": "DJs e música eletrônica",
+    "atores": "Atores"
   },
   "resultados": {
     "label": "Resultados",
@@ -577,6 +581,44 @@
         "value": "0 → 50 mil",
         "label": "seguidores sem mídia paga"
       }
+    ]
+  },
+  "eventos": {
+    "label": "Eventos",
+    "heading": "Festas com nome próprio",
+    "lead": "Labels locais que eu realizei e eventos privados que produzi para empresas.",
+    "caption": "Esse Dia Foi Gréa, com a casa cheia.",
+    "labelsTitle": "Labels locais",
+    "privadosTitle": "Eventos privados",
+    "labels": [
+      {
+        "name": "Esse Dia Foi Gréa",
+        "info": "2017 a 2019, a maior edição com 5.000 pessoas"
+      },
+      {
+        "name": "Ocean",
+        "info": "Estreia no 44º andar, com Gui Boratto"
+      },
+      {
+        "name": "Réveillon Café de la Musique",
+        "info": "No Goa Shantti"
+      },
+      {
+        "name": "Sol e Sofrência",
+        "info": "No Goa Shantti"
+      },
+      {
+        "name": "PDG in Goa"
+      },
+      {
+        "name": "Verão ON"
+      }
+    ],
+    "privados": [
+      "Moises.ai",
+      "AeC",
+      "Moura Dubeux",
+      "Congresso de Anestesistas"
     ]
   }
 }
