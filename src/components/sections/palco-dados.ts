@@ -219,19 +219,11 @@ export const PALCO: { id: "djs" | "musicos" | "atores" | "humoristas" | "palestr
           fonte: "https://commons.wikimedia.org/wiki/File:Fernanda_Souza_na_Se_eleve.jpg",
         },
       },
-      {
-        slug: "porta-dos-fundos",
-        nome: "Porta dos Fundos",
-        credito: {
-          autor: "Porta dos Fundos",
-          licenca: "Domínio público",
-          fonte: "https://commons.wikimedia.org/wiki/File:Porta_dos_Fundos.jpeg",
-        },
-      },
+      { slug: "porta-dos-fundos", larga: true, nome: "Porta dos Fundos", foto: true },
       { slug: "thiago-ventura", nome: "Thiago Ventura", foto: true },
       { slug: "rodrigo-marques", nome: "Rodrigo Marques", foto: true },
       { slug: "nando-viana", nome: "Nando Viana", foto: true },
-      { slug: "4-amigos", larga: true, nome: "4 Amigos", foto: true },
+      { slug: "4-amigos", nome: "4 Amigos", foto: true },
     ],
   },
   {

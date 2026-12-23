@@ -46,7 +46,8 @@ CORTES = {
     "silva": (10, 20, 600),
     "tiririca": (38, 0, 357),
     "whindersson-nunes": (116, 0, 394),
-    "4-amigos": (0, 20, 984),
+    "4-amigos": (246, 0, 558),
+    "porta-dos-fundos": (0, 0, 1024),
     "murilo-gun": (0, 60, 900),
     "bruno-be": (215, 0, 700),
     "cat-dealers": (110, 100, 900),
@@ -63,7 +64,7 @@ CORTES = {
     "rocksted": (42, 60, 440),
     "santti": (94, 0, 390),
 }
-LARGA = {"adriana-calcanhotto", "matheus-e-kauan", "4-amigos", "lucia-helena-galvao", "murilo-gun"}  # ocupa duas colunas na grade
+LARGA = {"adriana-calcanhotto", "matheus-e-kauan", "porta-dos-fundos", "lucia-helena-galvao", "murilo-gun"}  # ocupa duas colunas na grade
 MAX = {False: 600, True: 1000}  # nunca amplia: foto pequena sai no tamanho dela
 
 PEQUENAS = {"rodrigo-marques"}  # original pequeno: amplia com acabamento
@@ -93,9 +94,3 @@ for slug, (x, y, w) in CORTES.items():
         im = ampliar(im)
     im.save(destino / f"{slug}.webp", quality=86, method=6)
     print(slug, im.size)
-
-# marca quadrada: entra inteira, com o próprio fundo preto completando o 4:5
-marca = Image.open(origem / "porta-dos-fundos.img").convert("RGB")
-quadro = Image.new("RGB", (560, 700), "black")
-quadro.paste(marca.resize((520, 520), Image.LANCZOS), (20, 90))
-quadro.save(destino / "porta-dos-fundos.webp", quality=88, method=6)
