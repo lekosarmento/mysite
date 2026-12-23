@@ -7,7 +7,7 @@ src/components/sections/palco-dados.ts. Foto nova: acrescente em CORTES e lá.
 import sys
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageFilter
 
 # esquerda, topo e largura do recorte, em pixels do original
 CORTES = {
@@ -44,7 +44,7 @@ CORTES = {
     "bruno-be": (215, 0, 700),
     "cat-dealers": (110, 100, 900),
     "nando-viana": (560, 0, 560),
-    "rodrigo-marques": (61, 30, 260),
+    "rodrigo-marques": (41, 18, 300),
     "thiago-ventura": (0, 200, 1978),
     "wagner-santisteban": (108, 0, 384),
     "devochka": (0, 10, 474),
@@ -59,6 +59,17 @@ CORTES = {
 LARGA = {"adriana-calcanhotto", "matheus-e-kauan"}  # ocupa duas colunas na grade
 MAX = {False: 600, True: 1000}  # nunca amplia: foto pequena sai no tamanho dela
 
+PEQUENAS = {"rodrigo-marques"}  # original pequeno: amplia com acabamento
+
+
+def ampliar(im):
+    """Dobra o tamanho, limpa o ruído de JPEG na cor e devolve nitidez na luz."""
+    y, cb, cr = im.resize((640, 800), Image.LANCZOS).convert("YCbCr").split()
+    cb, cr = (c.filter(ImageFilter.GaussianBlur(1.6)) for c in (cb, cr))
+    y = y.filter(ImageFilter.GaussianBlur(0.5)).filter(ImageFilter.UnsharpMask(2.2, 70, 2))
+    return Image.merge("YCbCr", (y, cb, cr)).convert("RGB")
+
+
 origem = Path(sys.argv[1])
 destino = Path(__file__).resolve().parent.parent / "public/images/artistas"
 destino.mkdir(parents=True, exist_ok=True)
@@ -71,6 +82,8 @@ for slug, (x, y, w) in CORTES.items():
     im = im.crop((x, y, x + w, y + h))
     if w > MAX[larga]:
         im = im.resize((MAX[larga], round(MAX[larga] * h / w)), Image.LANCZOS)
+    if slug in PEQUENAS:
+        im = ampliar(im)
     im.save(destino / f"{slug}.webp", quality=86, method=6)
     print(slug, im.size)
 
