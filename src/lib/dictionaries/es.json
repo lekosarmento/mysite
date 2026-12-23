@@ -237,12 +237,12 @@
         "desc": "Diseñado, escrito y codificado por mí, incluido el agente que te recibió en la puerta.",
         "tags": [
           "next.js",
-          "r3f",
+          "ia",
           "diseño"
         ],
         "tech": [
           "Next.js",
-          "R3F",
+          "OpenAI",
           "framer-motion"
         ],
         "detail": "Portafolio en deck inmersivo vertical: escenas que se apilan con profundidad, i18n en tres idiomas y un agente de IA que presenta el sitio y después se convierte en chat.",
