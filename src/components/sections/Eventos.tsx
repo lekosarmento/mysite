@@ -4,6 +4,7 @@ import Image from "next/image";
 
 import { useLanguage } from "@/lib/LanguageContext";
 import { sceneNumber } from "@/components/deck/scenes";
+import { ProductLoop } from "@/components/ui/ProductLoop";
 
 /** Cena Eventos: labels locais que o Leko realizou e eventos privados para empresas. */
 export function Eventos() {
@@ -20,24 +21,41 @@ export function Eventos() {
       <p className="ed-lead rv">{t("eventos.lead")}</p>
 
       <div className="eventos rv">
-        <figure>
-          <div className="evento-foto">
-            <Image src="/images/eventos/grea.webp" alt="" fill quality={90} sizes="(max-width: 820px) 90vw, 42vw" />
+        <div className="evento-col">
+          <figure className="evento-grea">
+            <div className="evento-foto">
+              <Image src="/images/eventos/grea.webp" alt="" fill quality={90} sizes="(max-width: 820px) 90vw, 42vw" />
+            </div>
+            <figcaption>{t("eventos.caption")}</figcaption>
+          </figure>
+          <div className="evento-priv">
+            <h3 className="palco-cat">{t("eventos.privadosTitle")}</h3>
+            <p className="evento-privados">{privados.join(" · ")}</p>
           </div>
-          <figcaption>{t("eventos.caption")}</figcaption>
-        </figure>
-        <div>
-          <h3 className="palco-cat">{t("eventos.labelsTitle")}</h3>
-          <ul className="evento-labels">
-            {labels.map((l) => (
-              <li key={l.name}>
-                <strong>{l.name}</strong>
-                {l.info && <span>{l.info}</span>}
-              </li>
-            ))}
-          </ul>
-          <h3 className="palco-cat">{t("eventos.privadosTitle")}</h3>
-          <p className="evento-privados">{privados.join(" · ")}</p>
+        </div>
+        <div className="evento-col">
+          <div>
+            <h3 className="palco-cat">{t("eventos.labelsTitle")}</h3>
+            <ul className="evento-labels">
+              {labels.map((l) => (
+                <li key={l.name}>
+                  <strong>{l.name}</strong>
+                  {l.info && <span>{l.info}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <figure>
+            <div className="evento-foto evento-video">
+              <ProductLoop
+                video="/videos/eventos/ocean-drone"
+                image="/images/eventos/ocean-drone.webp"
+                alt={t("eventos.oceanAlt")}
+                vazio=""
+              />
+            </div>
+            <figcaption>{t("eventos.oceanCaption")}</figcaption>
+          </figure>
         </div>
       </div>
     </>
