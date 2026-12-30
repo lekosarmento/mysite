@@ -5,6 +5,7 @@ import { ArrowLeft, Moon, Sun } from "lucide-react";
 import { useSyncExternalStore } from "react";
 import { useLanguage } from "@/lib/LanguageContext";
 import { TEXTOS } from "@/lib/pulse/textos";
+import { Atalhos } from "./Atalhos";
 
 const IDIOMAS = [
   { codigo: "pt-BR", rotulo: "PT", nome: "Português" },
@@ -18,7 +19,7 @@ const assinarTema = (avisar: () => void) => {
   return () => o.disconnect();
 };
 
-/** Barra fixa da página: volta ao site, aviso de projeto fictício, idioma e tema. */
+/** Barra fixa da página: volta ao site, aviso de projeto fictício, atalhos, idioma e tema. */
 export function Barra() {
   const { locale, setLocale } = useLanguage();
   const t = TEXTOS[locale].barra;
@@ -33,9 +34,11 @@ export function Barra() {
     <header className="pl-barra">
       <Link href="/" scroll={false} className="pl-voltar">
         <ArrowLeft size={18} aria-hidden />
-        <span>{t.voltar}</span>
+        <span className="so-largo">{t.voltar}</span>
+        <span className="so-estreito">{t.voltarCurto}</span>
       </Link>
       <p>{t.aviso}</p>
+      <Atalhos rotulo={t.navegacao} secoes={t.secoes} />
       <div className="pl-ajustes">
         <div role="group" aria-label={t.idioma}>
           {IDIOMAS.map((i) => (

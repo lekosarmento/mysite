@@ -65,7 +65,7 @@ export function Comparador({ t, locale }: { t: TextosPulse["comparador"]; locale
   const leitura = `${metros.toLocaleString(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 })} m`;
 
   return (
-    <section className="pl-comparador">
+    <section id="implantacao" className="pl-comparador">
       <div className="cp-texto">
         <h2>{t.titulo}</h2>
         <p>{t.texto}</p>

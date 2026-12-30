@@ -49,7 +49,7 @@ export function Pranchas({ t, visor }: { t: TextosPulse["pranchas"]; visor: Text
   };
 
   return (
-    <section className="pl-pranchas" id="pranchas">
+    <section id="plantas" className="pl-pranchas">
       <div className="pr-cabeca">
         <h2>{t.titulo}</h2>
         <p>{t.texto} {t.idiomaPlantas}</p>

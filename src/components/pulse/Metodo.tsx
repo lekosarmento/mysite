@@ -22,7 +22,7 @@ export function Metodo({ t }: { t: TextosPulse["metodo"] }) {
   }, []);
 
   return (
-    <section className="pl-metodo">
+    <section id="metodologia" className="pl-metodo">
       <div className="mt-cabeca">
         <h2>{t.titulo}</h2>
         <div>

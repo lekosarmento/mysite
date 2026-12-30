@@ -1,11 +1,11 @@
-import type { IdPrancha, IdVista } from "./dados";
+import type { IdPrancha, IdSecao, IdVista } from "./dados";
 
 type Prancha = { titulo: string; problema: string; focos: [string, string, string]; alt: string };
 type Vista = { titulo: string; texto: string; alt: string };
 
 export interface TextosPulse {
-  barra: { voltar: string; aviso: string; idioma: string; tema: string };
-  abertura: { selo: string; pergunta: string; alt: string };
+  barra: { voltar: string; voltarCurto: string; aviso: string; idioma: string; tema: string; navegacao: string; secoes: Record<IdSecao, string> };
+  abertura: { autoria: string; pergunta: string; alt: string };
   desafio: {
     titulo: string; p1: string; p2: string;
     desenho: string; pessoas: [string, string]; terreno: [string, string]; equipe: [string, string];
@@ -23,9 +23,10 @@ export interface TextosPulse {
 }
 
 const pt: TextosPulse = {
-  barra: { voltar: "Voltar ao site", aviso: "Projeto fictício", idioma: "Idioma", tema: "Alternar tema claro e escuro" },
+  barra: { voltar: "Voltar ao site", voltarCurto: "Voltar", aviso: "Projeto fictício", idioma: "Idioma", tema: "Alternar tema claro e escuro",
+    navegacao: "Seções desta página", secoes: { conceito: "Conceito", implantacao: "Implantação", plantas: "Plantas", perspectivas: "Perspectivas", metodologia: "Metodologia" } },
   abertura: {
-    selo: "Estudo conceitual • Projeto fictício",
+    autoria: "Um estudo de produção executiva por Leko Sarmento.",
     pergunta: "Como transformar 14 mil metros quadrados em uma experiência para 5 mil pessoas?",
     alt: "Render do palco do PULSE à noite, visto do meio do público, com feixes de luz âmbar e azul abrindo no céu",
   },
@@ -102,9 +103,10 @@ const pt: TextosPulse = {
 };
 
 const en: TextosPulse = {
-  barra: { voltar: "Back to the site", aviso: "Fictional project", idioma: "Language", tema: "Switch between light and dark theme" },
+  barra: { voltar: "Back to the site", voltarCurto: "Back", aviso: "Fictional project", idioma: "Language", tema: "Switch between light and dark theme",
+    navegacao: "Sections on this page", secoes: { conceito: "Concept", implantacao: "Site plan", plantas: "Drawings", perspectivas: "Views", metodologia: "Method" } },
   abertura: {
-    selo: "Concept study • Fictional project",
+    autoria: "An executive production study by Leko Sarmento.",
     pergunta: "How do you turn 14,000 square metres into an experience for 5,000 people?",
     alt: "Render of the PULSE stage at night, seen from the middle of the crowd, with amber and blue beams opening into the sky",
   },
@@ -116,12 +118,12 @@ const en: TextosPulse = {
     pessoas: ["5,000", "people in the planned audience. Each dot is one of them, placed as in the plan."],
     terreno: ["14,000 m²", "of land, 140 x 100 m"],
     equipe: ["300", "crew members planned"],
-    pranchas: ["6", "technical sheets"],
+    pranchas: ["6", "technical drawings"],
     perspectivas: ["7", "3D viewpoints"],
-    lotacao: "Including crew, the study considers an occupancy of 5,300 people.",
+    lotacao: "Including crew, the study plans for a total capacity of 5,300 people.",
   },
   comparador: {
-    titulo: "From line to experience",
+    titulo: "From Blueprint to Live Experience",
     texto: "The same geometry, twice. On one side, the dimensioned site plan. On the other, the 3D view from above, with no perspective and at the same scale.",
     instrucao: "Drag the line to compare",
     planta: "Plan", render: "3D",
@@ -130,40 +132,40 @@ const en: TextosPulse = {
     altRender: "Orthographic night render of the same site, seen from above",
   },
   pranchas: {
-    titulo: "Engineering the operation",
-    texto: "Each sheet answers a question that comes up before the build.",
+    titulo: "Engineering the Operation",
+    texto: "Each drawing answers a question that comes up before load-in.",
     idiomaPlantas: "The drawings are in Portuguese.",
-    baixar: "Download all six sheets as PDF", telaCheia: "Open full screen", inteira: "See the whole sheet", lista: "Sheets", focos: "Details on this sheet",
+    baixar: "Download all six drawings as a PDF", telaCheia: "Open full screen", inteira: "See the full drawing", lista: "Drawings", focos: "Details in this drawing",
     itens: {
-      implantacao: { titulo: "General site plan", problema: "Where does everything go? Audience and service use separate accesses, and the backstage takes 44 of the 140 metres so freight arrives without crossing the dance floor.", focos: ["Stage and backstage", "VIP area and toilets", "Entrance and turnstiles"], alt: "Sheet 01, general site plan, with room schedule, occupancy and site dimensions" },
-      palco: { titulo: "Stage, plan, elevation and section", problema: "Can people at the back see the DJ? The section traces the sightline over the crowd and sets the height of the stage, the riser and the booth.", focos: ["Stage plan", "Front elevation", "Sightline"], alt: "Sheet 02, stage plan, front elevation and section, with specification table" },
-      evacuacao: { titulo: "Evacuation and emergency", problema: "Which way does each person leave? The audience was split across six exits. The time in the table only covers passing through the exit opening. It leaves out the walk and is not the total evacuation time. The checks are study references, not a safety certification.", focos: ["Audience split", "Emergency route", "Reference criteria"], alt: "Sheet 03, evacuation and emergency, with the audience coloured by exit and the emergency routes" },
-      eletrica: { titulo: "Power and sound", problema: "What if a generator stops? Two generators share the load and a third stands by. Loads are estimates and depend on the rider and the suppliers.", focos: ["Generators and main panel", "Cables under the crowd", "Single-line diagram"], alt: "Sheet 04, power and sound, with generators, panels, cables and sound coverage" },
-      detalhes: { titulo: "Details", problema: "Whatever repeats has to work well. Bar, toilets, queue, accessible platform, barricade and cable ramp, drawn at 1:50. The sheet also lists what a real event would still need.", focos: ["Accessible platform", "Toilets", "What is missing"], alt: "Sheet 05, details of the bar, toilets, entrance, accessible platform, barricade and cable ramp" },
-      perspectiva: { titulo: "Axonometric view", problema: "How do you explain all this to someone who does not read plans? Volumes and names in the right place, in a single image, for the first talk with the team.", focos: ["Stage", "Dressing rooms and docks", "Entrance"], alt: "Sheet 06, axonometric view with each area labelled" },
+      implantacao: { titulo: "Site plan", problema: "Where does everything go? Audience and service traffic have separate entrances, and backstage takes up 44 of the 140 metres so trucks can load in without crossing the dance floor.", focos: ["Stage and backstage", "VIP area and toilets", "Entrance and turnstiles"], alt: "Drawing 01, general site plan, with room schedule, capacity and site dimensions" },
+      palco: { titulo: "Stage plan, elevation and section", problema: "Can people at the back see the DJ? The section traces the sightline over the crowd and sets the height of the stage, the riser and the booth.", focos: ["Stage plan", "Front elevation", "Sightline"], alt: "Drawing 02, stage plan, front elevation and section, with specification table" },
+      evacuacao: { titulo: "Evacuation and emergency", problema: "Which way does each person leave? The audience is split across six exits. The time in the table only covers passing through the exit opening. It leaves out the walk and is not the total evacuation time. The checks are study references, not a safety certification.", focos: ["Audience split", "Emergency route", "Reference criteria"], alt: "Drawing 03, evacuation and emergency, with the audience coloured by exit and the emergency routes" },
+      eletrica: { titulo: "Power and sound", problema: "What if a generator stops? Two generators share the load and a third stands by. Loads are estimates and depend on the rider and the suppliers.", focos: ["Generators and main panel", "Cables under the crowd", "Single-line diagram"], alt: "Drawing 04, power and sound, with generators, panels, cables and sound coverage" },
+      detalhes: { titulo: "Details", problema: "Whatever repeats has to work well. Bar, toilets, queue, accessible platform, barricade and cable ramp, drawn at 1:50. It also lists what a real event would still need.", focos: ["Accessible platform", "Toilets", "What is missing"], alt: "Drawing 05, details of the bar, toilets, entrance, accessible platform, barricade and cable ramp" },
+      perspectiva: { titulo: "Axonometric view", problema: "How do you explain all this to someone who does not read plans? Volumes and names in the right place, in a single image, for the first meeting with the crew.", focos: ["Stage", "Dressing rooms and loading docks", "Entrance"], alt: "Drawing 06, axonometric view with each area labelled" },
     },
   },
   vistas: {
-    titulo: "Seven points of view", ampliar: "Enlarge", mapa: "Camera position on the plan",
+    titulo: "Seven Points of View", ampliar: "Enlarge", mapa: "Camera position on the plan",
     itens: {
       aerea: { titulo: "Aerial view at night", texto: "The first check is the whole picture. A full dance floor, clear edges and services running out of the audience's way.", alt: "Aerial night view of the festival, with a full dance floor, lit bars and the city behind" },
       publico: { titulo: "From the crowd", texto: "From the middle of the floor, the screen has to show above the raised hands. This is where the stage height makes sense.", alt: "Stage seen from the middle of the crowd, with the LED screen on and light beams" },
       palco: { titulo: "The stage up close", texto: "A 20 x 14 m stage, a 16 x 6 m LED screen and a roof at 11.50 m. The sound towers stay outside the stage opening.", alt: "Stage seen from the side, with trusses, sound towers, LED screen and DJ booth" },
       dj: { titulo: "The DJ's view", texto: "Whoever is on stage is part of the experience too. The booth position, the relationship with the crowd and the technical setup have to be planned together.", alt: "Crowd seen from the DJ booth, with the equipment in the foreground" },
       entrada: { titulo: "The entrance", texto: "Ten search and turnstile lanes. People who get through find open space before reaching the bars and the dance floor.", alt: "Festival entrance with ten turnstiles, lit bars and the stage in the distance" },
-      dia: { titulo: "Aerial view by day", texto: "Without show lighting, the logistics appear. Docks, generators, dressing rooms, toilets and the six exits.", alt: "Aerial day view of the whole site, with stage, audience, tents and surrounding streets" },
-      topo: { titulo: "View from above", texto: "The same scale as sheet 01. If something does not match here, it is wrong in the drawing or in the model.", alt: "Day view of the site from above, aligned with the site plan" },
+      dia: { titulo: "Aerial view by day", texto: "Without show lighting, the logistics appear. Loading docks, generators, dressing rooms, toilets and the six exits.", alt: "Aerial day view of the whole site, with stage, audience, tents and surrounding streets" },
+      topo: { titulo: "View from above", texto: "The same scale as drawing 01. If something does not match here, it is wrong in the drawing or in the model.", alt: "Day view of the site from above, aligned with the site plan" },
     },
   },
   metodo: {
     titulo: "20 years of experience. New tools.",
-    p1: "I started producing events in 2006. Today I use artificial intelligence, programming and 3D modelling to explore alternatives, anticipate problems and see decisions before the build.",
+    p1: "I started producing events in 2006. Today I use artificial intelligence, programming and 3D modelling to explore alternatives, anticipate problems and visualise decisions before load-in.",
     p2: "In this study I combined my executive production background with digital tools, with AI support, to develop a technical site plan and turn it into a three-dimensional experience.",
     passos: [
-      { titulo: "Operational planning", texto: "Occupancy, access, services, power and sightlines, before any drawing." },
+      { titulo: "Operational planning", texto: "Capacity, access, services, power and sightlines, before any drawing." },
       { titulo: "Geometry and technical drawing", texto: "Everything in metres and from the same origin, so drawing and model speak the same language." },
       { titulo: "Automation with Python", texto: "The code places the audience, splits people across the exits and works out the walking distances." },
-      { titulo: "CAD files", texto: "The sheets come out as DXF, organised in layers, blocks and dimensions, and then as A1 PDF." },
+      { titulo: "CAD files", texto: "The drawings come out as DXF, organised in layers, blocks and dimensions, and then as A1 PDF." },
       { titulo: "3D modelling", texto: "Blender reads the positions from the CAD file and raises the volumes in the same place." },
       { titulo: "Rendering", texto: "Light, materials and camera in Cycles, Blender's render engine." },
       { titulo: "Interactive visualisation", texto: "This page, where plan and render become one thing." },
@@ -173,7 +175,7 @@ const en: TextosPulse = {
   fim: {
     titulo: "An event starts long before the first ticket.",
     texto: "This study brings together some of the areas that make up my career. Production, strategy, creativity and technology.",
-    baixar: "Download technical sheets", eventos: "See my real events", conversar: "Talk to me", voltar: "Back to where I was",
+    baixar: "Download the technical drawings", eventos: "See my real events", conversar: "Talk to me", voltar: "Back to where I was",
     nota: "Original fictional project developed for portfolio purposes, with the support of artificial intelligence. The technical solutions shown are conceptual and require validation by the responsible professionals before any execution.",
     whatsapp: "Hi Leko, I saw the PULSE project on your website",
   },
@@ -181,9 +183,10 @@ const en: TextosPulse = {
 };
 
 const es: TextosPulse = {
-  barra: { voltar: "Volver al sitio", aviso: "Proyecto ficticio", idioma: "Idioma", tema: "Cambiar entre tema claro y oscuro" },
+  barra: { voltar: "Volver al sitio", voltarCurto: "Volver", aviso: "Proyecto ficticio", idioma: "Idioma", tema: "Cambiar entre tema claro y oscuro",
+    navegacao: "Secciones de esta página", secoes: { conceito: "Concepto", implantacao: "Implantación", plantas: "Planos", perspectivas: "Perspectivas", metodologia: "Metodología" } },
   abertura: {
-    selo: "Estudio conceptual • Proyecto ficticio",
+    autoria: "Un estudio de producción ejecutiva por Leko Sarmento.",
     pergunta: "¿Cómo transformar 14 mil metros cuadrados en una experiencia para 5 mil personas?",
     alt: "Render del escenario de PULSE de noche, visto desde el medio del público, con haces de luz ámbar y azul abriéndose en el cielo",
   },

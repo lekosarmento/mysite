@@ -42,7 +42,7 @@ export function Abertura({ t }: { t: TextosPulse["abertura"] }) {
   }, []);
 
   return (
-    <section ref={ref} className={`pl-abertura${loading ? "" : " pronta"}`}>
+    <section ref={ref} id="abertura" className={`pl-abertura${loading ? "" : " pronta"}`}>
       <div className="ab-cena">
         <Render alt={t.alt} />
         <h1>PULSE</h1>
@@ -53,7 +53,7 @@ export function Abertura({ t }: { t: TextosPulse["abertura"] }) {
       <div className="ab-texto">
         <p className="ab-sub">Electronic Music Experience</p>
         <p className="ab-pergunta">{t.pergunta}</p>
-        <p className="ab-selo">{t.selo}</p>
+        <p className="ab-autoria">{t.autoria}</p>
       </div>
     </section>
   );

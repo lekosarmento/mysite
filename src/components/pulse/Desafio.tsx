@@ -113,7 +113,7 @@ const TREZENTOS = Array.from({ length: 300 }, (_, i) => i);
 
 export function Desafio({ t }: { t: TextosPulse["desafio"] }) {
   return (
-    <section className="pl-desafio">
+    <section id="conceito" className="pl-desafio">
       <div className="df-texto">
         <h2>{t.titulo}</h2>
         <div>

@@ -84,7 +84,7 @@ export function Vistas({ t, visor }: { t: TextosPulse["vistas"]; visor: TextosPu
   }, []);
 
   return (
-    <section className="pl-vistas">
+    <section id="perspectivas" className="pl-vistas">
       <h2>{t.titulo}</h2>
       <div ref={trilho} className="vs-trilho">
         <div className="vs-palco">

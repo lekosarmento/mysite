@@ -4,6 +4,10 @@
  */
 export const TERRENO = { largura: 140, profundidade: 100 };
 
+/** Seções com atalho na barra, na ordem da página. O id é também a âncora do endereço. */
+export const SECOES = ["conceito", "implantacao", "plantas", "perspectivas", "metodologia"] as const;
+export type IdSecao = (typeof SECOES)[number];
+
 type Retangulo = [x0: number, y0: number, x1: number, y1: number];
 
 /** Contornos principais da prancha 01, usados nos desenhos em SVG da página. */
