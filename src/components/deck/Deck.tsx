@@ -1,11 +1,12 @@
 "use client";
 
-import { Fragment, useRef } from "react";
+import { Fragment, useEffect, useRef } from "react";
 import { SCENES } from "./scenes";
 import { Scene } from "./Scene";
 import { useDeck } from "./useDeck";
 import { ChapterSpine } from "./ChapterSpine";
 import { useLanguage } from "@/lib/LanguageContext";
+import { posicaoDeRetorno } from "@/lib/retorno";
 
 import { Hero } from "@/components/sections/Hero";
 import { Sobre } from "@/components/sections/Sobre";
@@ -45,6 +46,15 @@ export function Deck() {
   const ref = useRef<HTMLDivElement>(null);
   const activeId = useDeck(ref, SCENES.length);
   const { t } = useLanguage();
+
+  // quem volta de uma página de projeto cai no ponto da home de onde saiu
+  useEffect(() => {
+    const posicao = posicaoDeRetorno();
+    if (!posicao) return;
+    const ir = () => window.scrollTo({ top: posicao(), behavior: "instant" });
+    ir();
+    requestAnimationFrame(ir);
+  }, []);
 
   return (
     <div className="deck" ref={ref}>

@@ -598,6 +598,12 @@
     ]
   },
   "eventos": {
+    "pulse": {
+      "selo": "ESTUDO DE CASO AUTORAL",
+      "titulo": "Antes de abrir os portões.",
+      "texto": "Um festival fictício para 5 mil pessoas, desenvolvido do desenho técnico à visualização 3D, combinando experiência em produção de eventos e inteligência artificial.",
+      "botao": "Explorar o projeto PULSE ↗"
+    },
     "label": "Eventos",
     "heading": "Festas com nome próprio",
     "lead": "Labels locais que eu realizei e eventos privados que produzi para empresas.",

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useLanguage } from "@/lib/LanguageContext";
 import { sceneNumber } from "@/components/deck/scenes";
 import { ProductLoop } from "@/components/ui/ProductLoop";
+import { ChamadaPulse } from "@/components/ui/ChamadaPulse";
 
 /** Cena Eventos: labels locais que o Leko realizou e eventos privados para empresas. */
 export function Eventos() {
@@ -58,6 +59,8 @@ export function Eventos() {
           </figure>
         </div>
       </div>
+
+      <ChamadaPulse />
     </>
   );
 }

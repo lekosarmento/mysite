@@ -39,10 +39,9 @@ export function CustomCursor() {
     };
   }, []);
 
-  // Hide on mobile outright via CSS return
-  if (typeof window !== "undefined" && window.innerWidth < 768) {
-    return null;
-  }
+  // Só existe depois do primeiro movimento do mouse: igual no servidor e no
+  // cliente (sem erro de hidratação) e nunca aparece no celular.
+  if (mousePosition.x < 0) return null;
 
   return (
     <>
