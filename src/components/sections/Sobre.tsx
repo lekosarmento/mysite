@@ -48,7 +48,7 @@ export function Sobre() {
           <h2 className="title rv" style={{ fontSize: "clamp(34px,5.4vw,76px)", marginTop: 14 }}>
             {t("about.heading")}
           </h2>
-          {/* dois parágrafos e ponto. Os números (15+, 1.000+, MBA) estão nos
+          {/* dois parágrafos e ponto. Os números (20, 1.000+, MBA) estão nos
               stats logo abaixo e as marcas estão no mural de logos: repetir
               isso em prosa era dizer três vezes a mesma coisa. */}
           <p className="rv">{t("about.paragraph1")}</p>

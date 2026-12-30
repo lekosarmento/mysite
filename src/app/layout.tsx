@@ -27,12 +27,12 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://leko.ia.br"),
   title: "Leko Sarmento — Soluções com Inteligência Artificial",
-  description: "Construo agentes de IA, automações e produtos digitais. 15+ anos de experiência operacional aplicados à tecnologia. João Pessoa, Brasil.",
+  description: "Construo agentes de IA, automações e produtos digitais. 20 anos de experiência operacional aplicados à tecnologia. João Pessoa, Brasil.",
   keywords: ["IA", "Inteligência Artificial", "Agentes de IA", "WhatsApp", "Automação", "SaaS", "Next.js", "Leko Sarmento", "João Pessoa"],
   authors: [{ name: "José Werkley Sarmento Dias" }],
   openGraph: {
     title: "Leko Sarmento — Soluções com Inteligência Artificial",
-    description: "Construo agentes de IA, automações e produtos digitais. 15+ anos de experiência operacional aplicados à tecnologia.",
+    description: "Construo agentes de IA, automações e produtos digitais. 20 anos de experiência operacional aplicados à tecnologia.",
     siteName: "Leko Sarmento",
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
     locale: "pt_BR",

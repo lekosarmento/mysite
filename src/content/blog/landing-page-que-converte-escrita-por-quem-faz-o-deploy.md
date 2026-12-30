@@ -9,7 +9,7 @@ O processo padrão de uma landing page é mais ou menos assim. Alguém escreve a
 
 Quase nunca é a headline.
 
-Eu passei quinze anos do lado do marketing e hoje escrevo o código do que eu desenho. A travessia me deixou com uma conclusão desconfortável para os dois lados: **as decisões que mais mexem em conversão não aparecem no documento de copy nem no arquivo de design. Elas aparecem na implementação, tomadas por alguém que normalmente nunca viu o briefing e não foi convidado para a discussão sobre objetivo.**
+Eu passei vinte anos do lado do marketing e hoje escrevo o código do que eu desenho. A travessia me deixou com uma conclusão desconfortável para os dois lados: **as decisões que mais mexem em conversão não aparecem no documento de copy nem no arquivo de design. Elas aparecem na implementação, tomadas por alguém que normalmente nunca viu o briefing e não foi convidado para a discussão sobre objetivo.**
 
 Quem sobe a página no ar é o último editor do seu texto, mesmo sem escrever uma palavra.
 
