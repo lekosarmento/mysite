@@ -25,7 +25,8 @@
     "resultados": "Results",
     "palco": "Stage",
     "casas": "Venues",
-    "eventos": "Events"
+    "eventos": "Events",
+    "bastidores": "Backstage"
   },
   "nav": {
     "sobre": "About",
@@ -363,6 +364,13 @@
         "kind": "marketing"
       },
       {
+        "period": "since 2023",
+        "company": "Skybar · Goa Shantti · Campus Festival",
+        "role": "DJ",
+        "note": "Also Pipa Boat Party and Vicky Barcelona (São Paulo).",
+        "kind": "producao"
+      },
+      {
         "period": "2024–2026",
         "company": "Goa Shantti",
         "role": "Head of Marketing and Events",
@@ -479,9 +487,10 @@
         "stack": "My everyday tools: Claude, OpenAI, Gemini, n8n, Supabase, Next.js, and the AI creative arsenal. By the way, I'm built with one of them myself.",
         "contato": "And that's it! If anything here made sense for your business, this is the way. Or better: want to talk to me right now? Ask me anything.",
         "resultados": "Numbers with a name attached: 43,720 votes in João Gonçalves' campaign, a brand from 0 to 50 thousand followers and over a thousand events.",
-        "palco": "I'll start with the stage: these are some of the names I've brought, from Alok and Luan Santana to Paulo Gustavo and professor Lúcia Helena Galvão.",
+        "palco": "I'll start with the stage: these are some of the names I've brought, from Alok and Luan Santana to Paulo Gustavo and professor Lúcia Helena Galvão. And sometimes I'm the one playing: I'm a DJ too.",
         "casas": "These are the venues I worked in from the inside: promoter at Pink Elephant, managing partner at Skybar, with over a thousand events, and Head of Marketing at Goa Shantti, from 0 to 50 thousand followers.",
-        "eventos": "I also created and ran local party labels, like Esse Dia Foi Gréa and Ocean, plus private events for companies like Moises.ai, AeC and Moura Dubeux."
+        "eventos": "I also created and ran local party labels, like Esse Dia Foi Gréa and Ocean, plus private events for companies like Moises.ai, AeC and Moura Dubeux.",
+        "bastidores": "This is me on the inside: producing, with artists like Alok and Luan Santana, and also at festivals like Lollapalooza, Tomorrowland and Summer Breeze."
       }
     },
     "chat": {
@@ -506,7 +515,12 @@
     "credits": "Photo credits",
     "adapted": "Photos adapted: cropped and color treated.",
     "djs": "DJs and electronic music",
-    "atores": "Actors"
+    "atores": "Actors",
+    "djTitle": "And sometimes I'm the one playing",
+    "djText": "I've been DJing since 2023 and have played at Skybar, Goa Shantti, Campus Festival, Pipa Boat Party and Vicky Barcelona, in São Paulo. That's how I know what an artist needs when they arrive to perform.",
+    "djAltSkybar": "Leko in headphones DJing on the Skybar terrace at night, with the city lights behind him",
+    "djAltPista": "Leko seen from behind in the Skybar DJ booth, facing a packed dance floor",
+    "djAltGoa": "Leko in a white shirt and headphones DJing on stage at Goa Shantti"
   },
   "resultados": {
     "label": "Results",
@@ -618,5 +632,52 @@
       "Moura Dubeux",
       "Anesthesiologists' congress"
     ]
+  },
+  "bastidores": {
+    "label": "Backstage",
+    "heading": "From the inside",
+    "lead": "Producing, hosting artists, giving interviews. And out in the crowd, to see the big festivals up close.",
+    "fotos": {
+      "grea-backstage": {
+        "legenda": "Esse Dia Foi Gréa",
+        "alt": "Leko filming the stage from backstage"
+      },
+      "cafe-goa": {
+        "legenda": "Café de la Musique at Goa Shantti",
+        "alt": "Leko speaking into the microphone on stage"
+      },
+      "grea-palco": {
+        "legenda": "Esse Dia Foi Gréa",
+        "alt": "Leko and two colleagues on stage with the Gréa flag, a packed crowd behind them"
+      },
+      "alok": {
+        "legenda": "With Alok",
+        "alt": "Leko next to Alok"
+      },
+      "luan-santana": {
+        "legenda": "With Luan Santana",
+        "alt": "Leko next to Luan Santana"
+      },
+      "dubdogz": {
+        "legenda": "With Dubdogz",
+        "alt": "Leko in a group with the duo Dubdogz"
+      },
+      "entrevista-skybar": {
+        "legenda": "Interview at Skybar",
+        "alt": "Leko being interviewed on the Skybar terrace, with the city behind"
+      },
+      "lollapalooza": {
+        "legenda": "Lollapalooza",
+        "alt": "Leko in front of the Lollapalooza sign"
+      },
+      "tomorrowland": {
+        "legenda": "Tomorrowland",
+        "alt": "Leko with open arms in front of the Tomorrowland stage"
+      },
+      "summer-breeze": {
+        "legenda": "Summer Breeze Brasil",
+        "alt": "Leko with a giant guitar at Summer Breeze Brasil"
+      }
+    }
   }
 }

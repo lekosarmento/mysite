@@ -18,10 +18,11 @@ import { Recruiters } from "@/components/sections/Recruiters";
 import { Resultados } from "@/components/sections/Resultados";
 import { Casas } from "@/components/sections/Casas";
 import { Eventos } from "@/components/sections/Eventos";
+import { Bastidores } from "@/components/sections/Bastidores";
 import { Palco } from "@/components/sections/Palco";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 
-// As 13 cenas do deck, na ordem de SCENES.
+// As 14 cenas do deck, na ordem de SCENES.
 // (Products = "O resultado que eu entrego"; Projetos = "Portfólio".)
 const REGISTRY: Record<string, React.ComponentType> = {
   inicio: Hero,
@@ -32,6 +33,7 @@ const REGISTRY: Record<string, React.ComponentType> = {
   resultados: Resultados,
   palco: Palco,
   eventos: Eventos,
+  bastidores: Bastidores,
   casas: Casas,
   experiencia: Experience,
   formacao: Education,

@@ -29,6 +29,7 @@ const TOUR_POSES: Record<string, (typeof POSES)[keyof typeof POSES]> = {
   resultados: POSES.confiante,
   palco: POSES.destacando,
   eventos: POSES.apresentando,
+  bastidores: POSES.confiante,
   casas: POSES.confiante,
   experiencia: POSES.explicando,
   formacao: POSES.neutro,
