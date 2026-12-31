@@ -35,17 +35,6 @@ export function Eventos() {
           </div>
         </div>
         <div className="evento-col">
-          <div>
-            <h3 className="palco-cat">{t("eventos.labelsTitle")}</h3>
-            <ul className="evento-labels">
-              {labels.map((l) => (
-                <li key={l.name}>
-                  <strong>{l.name}</strong>
-                  {l.info && <span>{l.info}</span>}
-                </li>
-              ))}
-            </ul>
-          </div>
           <figure>
             <div className="evento-foto evento-video">
               <ProductLoop
@@ -57,6 +46,17 @@ export function Eventos() {
             </div>
             <figcaption>{t("eventos.oceanCaption")}</figcaption>
           </figure>
+          <div>
+            <h3 className="palco-cat">{t("eventos.labelsTitle")}</h3>
+            <ul className="evento-labels">
+              {labels.map((l) => (
+                <li key={l.name}>
+                  <strong>{l.name}</strong>
+                  {l.info && <span>{l.info}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
 
