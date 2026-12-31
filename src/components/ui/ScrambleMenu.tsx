@@ -1,8 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState, useCallback } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { useLanguage } from "@/lib/LanguageContext";
+import { guardarOrigem } from "@/lib/retorno";
 import { useMenu, MENU_WIDTH } from "@/lib/MenuContext";
 import { SCENES } from "@/components/deck/scenes";
 import { sceneScrollTop } from "@/components/deck/useDeck";
@@ -166,6 +168,15 @@ export function ScrambleMenu() {
             >
               ✕ {t("menu.close")}
             </button>
+
+            <Link
+              href="/eventos"
+              data-hover="true"
+              onClick={() => { guardarOrigem("eventos"); closeMenu(); }}
+              className="absolute left-[54px] top-[18px] flex md:hidden min-h-[40px] items-center text-[14px] font-semibold text-text-primary underline underline-offset-4 hover:text-accent-cyan"
+            >
+              {t("menu.trajetoria")}
+            </Link>
 
             {ITEMS.map((item, i) => (
               <ScrambleLink

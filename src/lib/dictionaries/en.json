@@ -5,6 +5,7 @@
     "tagline": "Think before you apply AI."
   },
   "menu": {
+    "trajetoria": "Event production",
     "open": "Menu",
     "close": "Close",
     "inicio": "Home",
@@ -351,7 +352,7 @@
       },
       {
         "period": "until 2020",
-        "company": "Helsinki Eventos",
+        "company": "Concerts and live shows",
         "role": "Head of production",
         "note": "Production for headline acts including Luan Santana, Alok and Whindersson Nunes.",
         "kind": "producao"
@@ -392,7 +393,7 @@
         "kind": "ia"
       },
       {
-        "period": "now",
+        "period": "since 2018",
         "company": "Helsinki Eventos",
         "role": "Event producer",
         "note": "Event planning and production.",
@@ -430,7 +431,7 @@
         "issuer": "Anthropic"
       },
       {
-        "name": "Intermediate Python",
+        "name": "Python, in development",
         "issuer": ""
       },
       {
@@ -458,7 +459,7 @@
     "identity": "Leko · José Werkley Sarmento Dias",
     "location": "João Pessoa, PB · Serving Brazil and worldwide",
     "whatsapp": "+55 (83) 98174-1213",
-    "email": "werkley.jose@gmail.com",
+    "email": "lekonegocios@gmail.com",
     "year": "MMXXVI",
     "visitor_label": "Visitor no."
   },
@@ -598,6 +599,10 @@
     ]
   },
   "eventos": {
+    "trajetoria": {
+      "texto": "Twenty years of parties, shows, venues and operations in one place.",
+      "botao": "See my events career"
+    },
     "pulse": {
       "texto": "I also develop technical event projects.",
       "botao": "View technical project"

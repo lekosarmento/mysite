@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useLanguage } from "@/lib/LanguageContext";
 import { sceneNumber } from "@/components/deck/scenes";
 
-const EMAIL = "werkley.jose@gmail.com";
+const EMAIL = "lekonegocios@gmail.com";
 const WHATSAPP = "https://wa.me/5583981741213?text=Oi%20Leko%2C%20vim%20pelo%20site";
 
 const REDES = [

@@ -1,11 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { useState, useEffect } from "react";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useLanguage } from "@/lib/LanguageContext";
 import { useMenu } from "@/lib/MenuContext";
+import { guardarOrigem } from "@/lib/retorno";
 import { Sun, Moon } from "lucide-react";
 import { ScrambleMenu } from "@/components/ui/ScrambleMenu";
 
@@ -71,6 +73,16 @@ export function Navbar() {
               "bg-[rgba(242,239,231,0.78)] backdrop-blur-md dark:bg-[rgba(18,16,12,0.65)]"
           )}
         >
+          {/* Página de eventos: no celular o link fica dentro do menu */}
+          <Link
+            href="/eventos"
+            onClick={() => guardarOrigem("eventos")}
+            data-hover="true"
+            className="hidden font-mono text-[11px] uppercase tracking-[1px] text-text-primary hover:text-accent-cyan md:block"
+          >
+            {t("menu.trajetoria")}
+          </Link>
+
           {/* Language Selector */}
           <div className="flex items-center gap-1">
             {locales.map((loc, i) => (

@@ -24,7 +24,7 @@ export interface TextosPulse {
 
 const pt: TextosPulse = {
   barra: { voltar: "Voltar ao site", voltarCurto: "Voltar", aviso: "Projeto fictício", idioma: "Idioma", tema: "Alternar tema claro e escuro",
-    navegacao: "Seções desta página", secoes: { conceito: "Conceito", implantacao: "Implantação", plantas: "Plantas", perspectivas: "Perspectivas", metodologia: "Metodologia" } },
+    navegacao: "Seções desta página", secoes: { conceito: "Conceito", implantacao: "Implantação", plantas: "Plantas", perspectivas: "Perspectivas", metodologia: "Metodologia", producao: "Produção" } },
   abertura: {
     autoria: "Um estudo de produção executiva por Leko Sarmento.",
     pergunta: "Como transformar 14 mil metros quadrados em uma experiência para 5 mil pessoas?",
@@ -104,7 +104,7 @@ const pt: TextosPulse = {
 
 const en: TextosPulse = {
   barra: { voltar: "Back to the site", voltarCurto: "Back", aviso: "Fictional project", idioma: "Language", tema: "Switch between light and dark theme",
-    navegacao: "Sections on this page", secoes: { conceito: "Concept", implantacao: "Site plan", plantas: "Drawings", perspectivas: "Views", metodologia: "Method" } },
+    navegacao: "Sections on this page", secoes: { conceito: "Concept", implantacao: "Site plan", plantas: "Drawings", perspectivas: "Views", metodologia: "Method", producao: "Production" } },
   abertura: {
     autoria: "An executive production study by Leko Sarmento.",
     pergunta: "How do you turn 14,000 square metres into an experience for 5,000 people?",
@@ -184,7 +184,7 @@ const en: TextosPulse = {
 
 const es: TextosPulse = {
   barra: { voltar: "Volver al sitio", voltarCurto: "Volver", aviso: "Proyecto ficticio", idioma: "Idioma", tema: "Cambiar entre tema claro y oscuro",
-    navegacao: "Secciones de esta página", secoes: { conceito: "Concepto", implantacao: "Implantación", plantas: "Planos", perspectivas: "Perspectivas", metodologia: "Metodología" } },
+    navegacao: "Secciones de esta página", secoes: { conceito: "Concepto", implantacao: "Implantación", plantas: "Planos", perspectivas: "Perspectivas", metodologia: "Metodología", producao: "Producción" } },
   abertura: {
     autoria: "Un estudio de producción ejecutiva por Leko Sarmento.",
     pergunta: "¿Cómo transformar 14 mil metros cuadrados en una experiencia para 5 mil personas?",

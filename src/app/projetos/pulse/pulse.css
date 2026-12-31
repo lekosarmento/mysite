@@ -205,6 +205,31 @@
 .mt-corpo li:not(.ativo) > * { opacity: .62; }
 .mt-corpo li p { color: var(--grafite); max-width: 26em; }
 
+/* produção executiva: índice ao lado no desktop, cada assunto abre no lugar no celular */
+.px { background: var(--folha); padding-block: clamp(72px, 13vh, 160px); }
+.px-cabeca { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px clamp(32px, 6vw, 110px); align-items: end; }
+.pulse .px-aviso { margin-top: 14px; font-size: 16px; color: var(--marca); font-weight: 600; }
+.px-mesa { display: grid; grid-template-columns: minmax(220px, .5fr) minmax(0, 1.5fr); grid-template-rows: repeat(9, auto) 1fr; column-gap: clamp(32px, 6vw, 110px); margin-top: clamp(40px, 7vh, 80px); border-top: 1px solid var(--traco); }
+.px-item { display: contents; }
+.px-item h3 { grid-column: 1; border-bottom: 1px solid var(--traco); }
+.pulse .px-item h3 button { width: 100%; min-height: 56px; text-align: left; font-weight: 600; font-size: clamp(18px, 1.4vw, 22px); letter-spacing: -.01em; color: var(--grafite); }
+.pulse .px-item h3 button:hover { color: var(--tinta); }
+.pulse .px-item h3 button[aria-expanded="true"] { color: var(--marca); font-weight: 700; }
+.px-painel { grid-column: 2; grid-row: 1 / -1; padding-top: 24px; }
+.pulse .px-frase { font-weight: 650; font-stretch: 90%; font-size: clamp(24px, 2.5vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+.px-painel dl { margin-top: 24px !important; }
+.px-painel dl > div { display: grid; grid-template-columns: minmax(130px, .42fr) minmax(0, 1fr); gap: 4px 28px; padding: 11px 0; border-top: 1px solid var(--traco); font-size: 17px; line-height: 1.5; }
+.px-painel dt { font-weight: 650; }
+.px-painel dd { color: var(--grafite); }
+.px-painel blockquote { margin: 24px 0 0; max-width: 62ch; display: grid; gap: 14px; }
+.pulse :is(.px-painel blockquote p, .px-nota) { font-size: 17px; }
+.pulse .px-nota { margin-top: 20px; color: var(--grafite); max-width: 62ch; }
+@media (max-width: 820px) {
+  .px-cabeca, .px-mesa { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .px-painel { grid-column: 1; grid-row: auto; padding: 18px 0 30px; border-bottom: 1px solid var(--traco); }
+}
+@media (max-width: 540px) { .px-painel dl > div { grid-template-columns: minmax(0, 1fr); } }
+
 /* 7. encerramento */
 .pl-fim { background: var(--noite); color: var(--neve); padding-block: clamp(96px, 17vh, 210px) clamp(72px, 12vh, 140px); display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px clamp(40px, 7vw, 130px); align-items: end; }
 .pl-fim ul { margin-top: 28px !important; }

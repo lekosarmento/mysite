@@ -34,7 +34,7 @@ export function Footer() {
           <a href="https://wa.me/5583981741213" target="_blank" rel="noopener noreferrer" className="font-mono text-[12px] text-text-secondary hover:text-white transition-colors">
             {t("footer.whatsapp")}
           </a>
-          <a href="mailto:werkley.jose@gmail.com" className="font-mono text-[12px] text-text-secondary hover:text-white transition-colors">
+          <a href="mailto:lekonegocios@gmail.com" className="font-mono text-[12px] text-text-secondary hover:text-white transition-colors">
             {t("footer.email")}
           </a>
         </div>

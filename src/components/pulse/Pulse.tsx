@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { useLanguage } from "@/lib/LanguageContext";
 import { PDF } from "@/lib/pulse/dados";
+import { PRODUCAO } from "@/lib/pulse/producao";
 import { TEXTOS } from "@/lib/pulse/textos";
 import { esquecerOrigem, marcarVolta } from "@/lib/retorno";
 import { Barra } from "./Barra";
@@ -13,6 +14,7 @@ import { Comparador } from "./Comparador";
 import { Pranchas } from "./Pranchas";
 import { Vistas } from "./Vistas";
 import { Metodo } from "./Metodo";
+import { Producao } from "./Producao";
 
 /** Estudo de caso do PULSE, festival fictício. Página fora do deck da home. */
 export function Pulse() {
@@ -32,6 +34,7 @@ export function Pulse() {
         <Pranchas t={t.pranchas} visor={t.visor} />
         <Vistas t={t.vistas} visor={t.visor} />
         <Metodo t={t.metodo} />
+        <Producao t={PRODUCAO[locale]} />
         <section className="pl-fim">
           <h2>{t.fim.titulo}</h2>
           <div>

@@ -5,6 +5,7 @@
     "tagline": "Pensar antes de aplicar IA."
   },
   "menu": {
+    "trajetoria": "Produção de eventos",
     "open": "Menu",
     "close": "Fechar",
     "inicio": "Início",
@@ -351,7 +352,7 @@
       },
       {
         "period": "até 2020",
-        "company": "Helsinki Eventos",
+        "company": "Shows e espetáculos",
         "role": "Diretor de produção",
         "note": "Produção com Luan Santana, Alok, Paulo Gustavo e Whindersson Nunes.",
         "kind": "producao"
@@ -392,7 +393,7 @@
         "kind": "ia"
       },
       {
-        "period": "hoje",
+        "period": "desde 2018",
         "company": "Helsinki Eventos",
         "role": "Produtor de eventos",
         "note": "Planejamento e produção de eventos.",
@@ -430,7 +431,7 @@
         "issuer": "Anthropic"
       },
       {
-        "name": "Python intermediário",
+        "name": "Python, em desenvolvimento",
         "issuer": ""
       },
       {
@@ -458,7 +459,7 @@
     "identity": "Leko · José Werkley Sarmento Dias",
     "location": "João Pessoa, PB · Atendimento Brasil e exterior",
     "whatsapp": "+55 (83) 98174-1213",
-    "email": "werkley.jose@gmail.com",
+    "email": "lekonegocios@gmail.com",
     "year": "MMXXVI",
     "visitor_label": "Visitante nº"
   },
@@ -598,6 +599,10 @@
     ]
   },
   "eventos": {
+    "trajetoria": {
+      "texto": "Vinte anos de festas, shows, casas e operações em um só lugar.",
+      "botao": "Conhecer minha trajetória em eventos"
+    },
     "pulse": {
       "texto": "Também desenvolvo projetos técnicos de eventos.",
       "botao": "Ver projeto técnico"

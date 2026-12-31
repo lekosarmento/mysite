@@ -802,6 +802,9 @@
 
 /* botão para o PULSE, no fim da cena Eventos */
 .chamada-pulse { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: clamp(32px, 5vh, 56px); padding-bottom: clamp(32px, 6vh, 64px); }
+.chamada-pulse.chamada-trajetoria { padding-bottom: 0; }
+.chamada-pulse.chamada-trajetoria + .chamada-pulse { margin-top: 22px; }
+.chamada-pulse.chamada-trajetoria .pill:not(:hover) { color: #fff; border-color: #A45832; }
 .chamada-pulse p { margin: 0; font-size: 17px; line-height: 1.5; color: rgba(244, 238, 227, .82); }
 .chamada-pulse .pill { min-height: 44px; display: inline-flex; align-items: center; }
 .chamada-pulse .pill:not(:hover) { color: #e8a27c; border-color: #d98a5f; }
