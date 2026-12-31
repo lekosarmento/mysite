@@ -599,10 +599,8 @@
   },
   "eventos": {
     "pulse": {
-      "selo": "ORIGINAL CASE STUDY",
-      "titulo": "Before the gates open.",
-      "texto": "A fictional festival for 5,000 people, developed from technical drawing to 3D visualisation, combining event production experience and artificial intelligence.",
-      "botao": "Explore the PULSE project ↗"
+      "texto": "I also develop technical event projects.",
+      "botao": "View technical project"
     },
     "label": "Events",
     "heading": "Parties with a name of their own",
