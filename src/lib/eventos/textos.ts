@@ -10,7 +10,7 @@ export interface TextosEventos {
   projetos: { label: string; titulo: string; papel: string };
   grea: { papel: string; frase: string; texto: string; fatos: Par[]; fiz: string[]; alt: string };
   ocean: { papel: string; andar: string; frase: string; texto: string; estreia: string; elenco: string; marcasTitulo: string; edicoesTitulo: string;
-    edicoes: { data: string; nome: string; publico: string }[]; altDrone: string; altCima: string; altBruno: string; legDrone: string; legCima: string; legBruno: string };
+    edicoes: { data: string; nome: string; publico: string }[]; altDrone: string; altFesta: string; altDjs: string; legDrone: string; legFesta: string; legDjs: string };
   kawaii: { papel: string; frase: string; texto: string; dia: { hora: string; titulo: string; texto: string }[]; fatos: Par[]; fiz: string[]; cozinha: string; alt: string; legenda: string };
   goa: { papel: string; frase: string; texto: string; fatos: Par[]; altPdg: string; altCafe: string; altReveillon: string; legPdg: string; legCafe: string; legReveillon: string };
   sky: { papel: string; frase: string; texto: string; fiz: string[]; alt: string; legenda: string };
@@ -72,9 +72,9 @@ const pt: TextosEventos = {
       { data: "16 e 17 dez 2021", nome: "Dubdogz e Bruno Be", publico: "400 por noite" },
     ],
     altDrone: "Drone se aproxima da varanda iluminada da OCEAN à noite, com a pista cheia e a cidade embaixo",
-    altCima: "Pista da OCEAN vista de cima à noite, com o público e a cabine junto ao guarda-corpo iluminado",
-    altBruno: "Bruno Be tocando na OCEAN, com o braço para cima e o telão atrás",
-    legDrone: "A varanda vista do drone.", legCima: "A pista vista de cima.", legBruno: "Bruno Be, dezembro de 2021.",
+    altFesta: "Cenas da OCEAN no SkyLounge: DJs na cabine, a pista cheia e a torre à noite",
+    altDjs: "Cenas de Dubdogz e Bruno Be tocando na OCEAN, com o público de braços para cima e papel picado",
+    legDrone: "A varanda vista do drone.", legFesta: "A pista por dentro, no SkyLounge.", legDjs: "Dubdogz e Bruno Be, dezembro de 2021.",
   },
   kawaii: {
     papel: "Um dos três sócios, à frente da produção · verão 2021/22",
@@ -101,7 +101,7 @@ const pt: TextosEventos = {
     legPdg: "PDG in Goa", legCafe: "Café de la Musique", legReveillon: "Réveillon Café de la Musique",
   },
   sky: {
-    papel: "Sócio gestor de marketing e eventos · 2020 a 2025",
+    papel: "Head de Marketing, Eventos e Operações · 2020 a 2025",
     frase: "Três casas, um prédio e uma agenda que não parava.",
     texto: "Skybar, SkyRestô e SkyLounge funcionavam integrados no Tour Genève, em João Pessoa. Foram mais de 1.000 eventos em cinco anos, entre programação própria e ativações de marca.",
     fiz: ["Programação própria", "Ativações de marca", "Gestão de fornecedores", "Gestão de equipes", "Gastronomia e entretenimento integrados", "Experiência do público"],
@@ -259,9 +259,9 @@ const en: TextosEventos = {
       { data: "16 and 17 Dec 2021", nome: "Dubdogz and Bruno Be", publico: "400 per night" },
     ],
     altDrone: "A drone approaches the lit OCEAN terrace at night, with a full dance floor and the city below",
-    altCima: "The OCEAN dance floor from above at night, with the crowd and the booth by the lit railing",
-    altBruno: "Bruno Be playing at OCEAN, arm raised, with the screen behind him",
-    legDrone: "The terrace, seen from the drone.", legCima: "The dance floor from above.", legBruno: "Bruno Be, December 2021.",
+    altFesta: "Scenes from OCEAN at SkyLounge: DJs in the booth, a full dance floor and the tower at night",
+    altDjs: "Scenes of Dubdogz and Bruno Be playing at OCEAN, with the crowd raising their hands under confetti",
+    legDrone: "The terrace, seen from the drone.", legFesta: "Inside the party, at SkyLounge.", legDjs: "Dubdogz and Bruno Be, December 2021.",
   },
   kawaii: {
     papel: "One of three partners, leading production · summer 2021/22",
@@ -288,7 +288,7 @@ const en: TextosEventos = {
     legPdg: "PDG in Goa", legCafe: "Café de la Musique", legReveillon: "Café de la Musique New Year's Eve",
   },
   sky: {
-    papel: "Managing partner, marketing and events · 2020 to 2025",
+    papel: "Head of Marketing, Events and Operations · 2020 to 2025",
     frase: "Three venues, one tower and a calendar that never stopped.",
     texto: "Skybar, SkyRestô and SkyLounge ran together at Tour Genève, in João Pessoa. That meant more than 1,000 events in five years, between our own programming and brand activations.",
     fiz: ["Own programming", "Brand activations", "Supplier management", "Team management", "Food and entertainment together", "Guest experience"],
@@ -446,9 +446,9 @@ const es: TextosEventos = {
       { data: "16 y 17 dic 2021", nome: "Dubdogz y Bruno Be", publico: "400 por noche" },
     ],
     altDrone: "Un dron se acerca a la terraza iluminada de OCEAN de noche, con la pista llena y la ciudad abajo",
-    altCima: "Pista de OCEAN vista desde arriba de noche, con el público y la cabina junto a la baranda iluminada",
-    altBruno: "Bruno Be tocando en OCEAN, con el brazo en alto y la pantalla detrás",
-    legDrone: "La terraza vista desde el dron.", legCima: "La pista vista desde arriba.", legBruno: "Bruno Be, diciembre de 2021.",
+    altFesta: "Escenas de OCEAN en SkyLounge: DJs en la cabina, la pista llena y la torre de noche",
+    altDjs: "Escenas de Dubdogz y Bruno Be tocando en OCEAN, con el público con los brazos en alto y papel picado",
+    legDrone: "La terraza vista desde el dron.", legFesta: "La pista por dentro, en SkyLounge.", legDjs: "Dubdogz y Bruno Be, diciembre de 2021.",
   },
   kawaii: {
     papel: "Uno de los tres socios, al frente de la producción · verano 2021/22",
@@ -475,7 +475,7 @@ const es: TextosEventos = {
     legPdg: "PDG in Goa", legCafe: "Café de la Musique", legReveillon: "Año Nuevo Café de la Musique",
   },
   sky: {
-    papel: "Socio gestor de marketing y eventos · 2020 a 2025",
+    papel: "Head de Marketing, Eventos y Operaciones · 2020 a 2025",
     frase: "Tres casas, un edificio y una agenda que no paraba.",
     texto: "Skybar, SkyRestô y SkyLounge funcionaban integrados en el Tour Genève, en João Pessoa. Fueron más de 1.000 eventos en cinco años, entre programación propia y activaciones de marca.",
     fiz: ["Programación propia", "Activaciones de marca", "Gestión de proveedores", "Gestión de equipos", "Gastronomía y entretenimiento integrados", "Experiencia del público"],

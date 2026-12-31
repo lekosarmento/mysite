@@ -11,8 +11,8 @@ export type IdSecao = (typeof SECOES)[number];
 
 /** Atrações de música eletrônica contratadas diretamente pelo Leko. */
 export const CONTRATADOS = [
-  "Alok", "Bhaskar", "Bruno Be", "Carola", "Dubdogz", "Gui Boratto", "Kolombo", "KVSH", "Liu", "LouLou Players",
-  "Malifoo", "Martijn ten Velden", "Öwnboss", "Rocksted", "Rooftime", "Shapeless",
+  "Alok", "Bhaskar", "Bruno Be", "Carola", "Cat Dealers", "Dubdogz", "Groove Delight", "Gui Boratto", "Kolombo", "KVSH", "Liu", "LouLou Players",
+  "Malifoo", "Martijn ten Velden", "Öwnboss", "Rocksted", "Rooftime", "Shapeless", "Vintage Culture",
 ];
 
 /** Já aparecem com nome e público na seção de shows. */

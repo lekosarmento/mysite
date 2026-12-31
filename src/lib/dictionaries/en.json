@@ -360,7 +360,7 @@
       {
         "period": "2020–2025",
         "company": "Skybar · Skylounge · Skyrestô",
-        "role": "Partner, marketing and events",
+        "role": "Head of Marketing, Events and Operations",
         "note": "1,000+ events in five years, an operation of more than 100 people.",
         "kind": "marketing"
       },
@@ -489,7 +489,7 @@
         "contato": "And that's it! If anything here made sense for your business, this is the way. Or better: want to talk to me right now? Ask me anything.",
         "resultados": "Numbers with a name attached: 43,720 votes in João Gonçalves' campaign, a brand from 0 to 50 thousand followers and over a thousand events.",
         "palco": "I'll start with the stage: these are some of the names I've brought, from Alok and Luan Santana to Paulo Gustavo and professor Lúcia Helena Galvão. And sometimes I'm the one playing: I'm a DJ too.",
-        "casas": "These are the venues I worked in from the inside: promoter at Pink Elephant, managing partner at Skybar, with over a thousand events, and Head of Marketing at Goa Shantti, from 0 to 50 thousand followers.",
+        "casas": "These are the venues I worked in from the inside: promoter at Pink Elephant, Head of Marketing, Events and Operations at Skybar, with over a thousand events, and Head of Marketing at Goa Shantti, from 0 to 50 thousand followers.",
         "eventos": "I also created and ran local party labels, like Esse Dia Foi Gréa and Ocean, plus private events for companies like Moises.ai, AeC and Moura Dubeux.",
         "bastidores": "This is me on the inside: producing, with artists like Alok and Luan Santana, and also at festivals like Lollapalooza, Tomorrowland and Summer Breeze."
       }
@@ -568,7 +568,7 @@
   "casas": {
     "label": "Venues",
     "heading": "The venues I helped grow",
-    "lead": "This wasn't agency work. I was on the inside, from promoter to managing partner.",
+    "lead": "This wasn't agency work. I was on the inside, from promoter to Head.",
     "credit": "Goa Shantti photo: Alécio Barrêto.",
     "items": [
       {
@@ -582,7 +582,7 @@
         "name": "Skybar",
         "image": "/images/casas/skybar.webp",
         "period": "2020–2025",
-        "role": "Managing partner, marketing and events",
+        "role": "Head of Marketing, Events and Operations",
         "desc": "Considered the highest bar in Brazil with an ocean view. Three integrated venues in João Pessoa (Skybar, Skylounge and Skyrestô), with their own programming and brand activations.",
         "value": "1,000+",
         "label": "events in five years"

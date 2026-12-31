@@ -122,14 +122,14 @@ export function Eventos() {
                 <div><dt>{t.ocean.marcasTitulo}</dt><dd>Coca-Cola, Dewar&apos;s, Heineken, Bombay, Grey Goose, Burn, UNIESP</dd></div>
               </dl>
             </div>
-            <Foto classe="rv oc-cima" nome="ocean-cima" alt={t.ocean.altCima} legenda={t.ocean.legCima} p={0.8} sizes="(max-width: 820px) 90vw, 34vw" />
+            <Loop classe="rv oc-cima" nome="ocean-festa" alt={t.ocean.altFesta} legenda={t.ocean.legFesta} p={0.8} />
           </div>
           <div className="oc-depois">
             <div className="rv">
               <h4>{t.ocean.edicoesTitulo}</h4>
               <ul>{t.ocean.edicoes.map((e) => <li key={e.nome}><span>{e.data}</span><strong>{e.nome}</strong><span>{e.publico}</span></li>)}</ul>
             </div>
-            <Foto classe="rv" nome="ocean-bruno" alt={t.ocean.altBruno} legenda={t.ocean.legBruno} p={1.78} sizes="(max-width: 820px) 90vw, 36vw" />
+            <Loop classe="rv" nome="ocean-djs" alt={t.ocean.altDjs} legenda={t.ocean.legDjs} p={1.78} />
           </div>
         </Secao>
 

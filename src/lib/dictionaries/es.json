@@ -360,7 +360,7 @@
       {
         "period": "2020–2025",
         "company": "Skybar · Skylounge · Skyrestô",
-        "role": "Socio gestor de marketing y eventos",
+        "role": "Head de Marketing, Eventos y Operaciones",
         "note": "1.000+ eventos en cinco años, operación con más de 100 personas.",
         "kind": "marketing"
       },
@@ -489,7 +489,7 @@
         "contato": "¡Y eso es todo! Si algo aquí tuvo sentido para tu negocio, este es el camino. O mejor: ¿quieres hablar conmigo ahora mismo? Pregúntame lo que quieras.",
         "resultados": "Números con nombre y apellido: 43.720 votos en la campaña de João Gonçalves, una marca de 0 a 50 mil seguidores y más de mil eventos.",
         "palco": "Empiezo por el escenario: estos son algunos de los nombres que llevé, de Alok y Luan Santana a Paulo Gustavo y la profesora Lúcia Helena Galvão. Y a veces el que toca soy yo: también soy DJ.",
-        "casas": "Estas son las casas en las que trabajé desde dentro: promotor en Pink Elephant, socio gestor en Skybar, con más de mil eventos, y Head de Marketing en Goa Shantti, de 0 a 50 mil seguidores.",
+        "casas": "Estas son las casas en las que trabajé desde dentro: promotor en Pink Elephant, Head de Marketing, Eventos y Operaciones en Skybar, con más de mil eventos, y Head de Marketing en Goa Shantti, de 0 a 50 mil seguidores.",
         "eventos": "También creé y realicé labels locales, como Esse Dia Foi Gréa y Ocean, y eventos privados para empresas como Moises.ai, AeC y Moura Dubeux.",
         "bastidores": "Aquí estoy yo desde adentro: produciendo, con artistas como Alok y Luan Santana, y también en festivales como Lollapalooza, Tomorrowland y Summer Breeze."
       }
@@ -568,7 +568,7 @@
   "casas": {
     "label": "Casas",
     "heading": "Las casas que hice crecer",
-    "lead": "No fue trabajo de agencia. Yo estaba dentro de la casa, de promotor a socio gestor.",
+    "lead": "No fue trabajo de agencia. Yo estaba dentro de la casa, de promotor a Head.",
     "credit": "Foto de Goa Shantti: Alécio Barrêto.",
     "items": [
       {
@@ -582,7 +582,7 @@
         "name": "Skybar",
         "image": "/images/casas/skybar.webp",
         "period": "2020–2025",
-        "role": "Socio gestor de marketing y eventos",
+        "role": "Head de Marketing, Eventos y Operaciones",
         "desc": "Considerado el bar más alto de Brasil con vista al mar. Eran tres casas integradas en João Pessoa (Skybar, Skylounge y Skyrestô), con programación propia y activaciones de marca.",
         "value": "1.000+",
         "label": "eventos en cinco años"
