@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { Eventos } from "@/components/eventos/Eventos";
-import { INICIO_CARREIRA } from "@/lib/eventos/dados";
+import { ANOS } from "@/lib/eventos/dados";
 import "./eventos.css";
 
 const title = "Leko Sarmento | Produção Executiva de Eventos";
-const description = `${new Date().getFullYear() - INICIO_CARREIRA} anos de experiência em produção de eventos, festivais, shows, gestão de operações e contratação artística.`;
+const description = `${ANOS} anos de experiência em produção de eventos, festivais, shows, gestão de operações e contratação artística.`;
 const og = { url: "/images/trajetoria/og.jpg", width: 1200, height: 630, alt: "Leko nos bastidores do Esse Dia Foi Gréa, de frente para o palco" };
 
 export const metadata: Metadata = {

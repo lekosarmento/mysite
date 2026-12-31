@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useSyncExternalStore, type CSSProperties } from "react";
+import { useEffect, type CSSProperties } from "react";
 import { ProductLoop } from "@/components/ui/ProductLoop";
 import { useLanguage } from "@/lib/LanguageContext";
 import { marcarVolta } from "@/lib/retorno";
-import { CONTRATADOS, CURRICULO, EMAIL, IDEAFLOW, INICIO_CARREIRA, OUTROS, WHATSAPP } from "@/lib/eventos/dados";
+import { ANOS, CONTRATADOS, CURRICULO, EMAIL, IDEAFLOW, OUTROS, WHATSAPP } from "@/lib/eventos/dados";
 import { TEXTOS } from "@/lib/eventos/textos";
 import { Barra } from "./Barra";
 import { Cabine } from "./Cabine";
@@ -16,7 +16,6 @@ import { Secao } from "./Secao";
 
 const IMG = "/images/trajetoria";
 const VID = "/videos/trajetoria";
-const anosAgora = () => new Date().getFullYear() - INICIO_CARREIRA;
 
 function Foto({ nome, alt, legenda, p, sizes, classe = "" }: { nome: string; alt: string; legenda?: string; p: number; sizes: string; classe?: string }) {
   return (
@@ -48,7 +47,6 @@ const Fiz = ({ titulo, itens }: { titulo: string; itens: string[] }) => (
 export function Eventos() {
   const { locale } = useLanguage();
   const t = TEXTOS[locale];
-  const anos = useSyncExternalStore(() => () => {}, anosAgora, anosAgora);
 
   useEffect(() => marcarVolta, []);
 
@@ -75,7 +73,7 @@ export function Eventos() {
         <Secao id="numeros" tema="paper" classe="ev-numeros">
           <div className="idxbig rv">{t.numeros.label}</div>
           <div className="nm-topo">
-            <p className="nm-anos rv"><strong suppressHydrationWarning>{anos}</strong> <span><b>{t.numeros.anos[0]}</b> {t.numeros.anos[1]}</span></p>
+            <p className="nm-anos rv"><strong suppressHydrationWarning>{ANOS}</strong> <span><b>{t.numeros.anos[0]}</b> {t.numeros.anos[1]}</span></p>
             <h2 className="title rv">{t.numeros.titulo}</h2>
           </div>
           <ul className="nm-lista rv">

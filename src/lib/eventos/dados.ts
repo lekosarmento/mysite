@@ -1,6 +1,7 @@
 import { PALCO } from "@/components/sections/palco-dados";
 
-export const INICIO_CARREIRA = 2006;
+/** Fixo a pedido do Leko, igual à home. */
+export const ANOS = 20;
 export const EMAIL = "lekonegocios@gmail.com";
 export const WHATSAPP = "5583981741213";
 export const CURRICULO = "/docs/curriculo-leko-sarmento-producao-executiva.pdf";
